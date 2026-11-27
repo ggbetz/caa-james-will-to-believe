@@ -2,14 +2,33 @@
 
 <img src="docs/assets/logo.png" alt="Argunauts logo" width="120"/>
 
-# Argunauts: [YOUR_PROJECT_TITLE]
+# Argunauts: William James, "The Will to Believe"
 
 [![ci](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/debatelab/argunauts-starter)
-[![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
 
 </div>
+
+## About this repository
+
+A comprehensive argumentation analysis of William James's essay **"The Will to Believe"** (1896), produced with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+
+**Source.** [`corpus/james_will-to-believe.md`](corpus/james_will-to-believe.md): the full text of the essay (about 9,000 words, sections I–X, with James's five footnotes), as printed in *The Will to Believe and Other Essays in Popular Philosophy* (1897); text from [Project Gutenberg](https://www.gutenberg.org/ebooks/26659). <!-- TODO: verify source link -->
+
+**What's in the essay.** Delivered as an address to the Philosophical Clubs of Yale and Brown, the essay is "a defence of our right to adopt a believing attitude in religious matters, in spite of the fact that our merely logical intellect may not have been coerced." James distinguishes options that are live or dead, forced or avoidable, momentous or trivial, and defends the thesis that "our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds." Along the way he criticizes Pascal's wager, takes on the evidentialism of W. K. Clifford ("it is wrong always, everywhere, and for every one, to believe anything upon insufficient evidence") and T. H. Huxley, contrasts the two duties "we must know the truth; and we must avoid error", argues that in moral and social questions faith in a fact can help create the fact, and applies all this to the religious hypothesis. Unlike a debate synopsis, the text is a single continuous argument with its opponents' positions embedded in it, so the agents have to separate James's own reasoning from the views he reports and rejects.
+
+**Setup.** Template defaults: the *systematic* profile in [`work/spec.md`](work/spec.md), with model configuration in `models.local.yaml` (gitignored). Results go to [`work/`](work/) as described under [Check the results](#7-check-the-results) below.
+
+**Results.** [STATUS: complete / incomplete]: `just all-validate` [passes / fails] ([N] checks, [N] errors) and [all / N open] milestones in [`work/plan.md`](work/plan.md) [are closed]. The [argument map](work/reconstructions/map.argdown) organizes [N] arguments around [CENTRAL CLAIM(S), e.g. `[Will to Believe]`] in [N] connected component(s). [MAIN STRUCTURE: e.g. how James's thesis is supported, how Clifford's and Huxley's evidentialism and Pascal's wager enter the map, local controversies.] [N] arguments are [reconstructed](work/reconstructions/arguments/) as premise–conclusion structures; [N] of them ([NAMES]) are formalized and checked for validity with Z3. [NOTABLE RFCs / framing decisions, e.g. [RFC 0001](work/rfcs/).] The run took [N] unattended session(s) ([N] agent sessions, [DURATION]); logs are in [`runs/`](runs/). Known weaknesses: [WEAKNESSES].
+
+[![Argument map of "The Will to Believe"](docs/assets/argument-map.png)](docs/assets/argument-map.png)
+
+*Argument map rendered from [`work/reconstructions/map.argdown`](work/reconstructions/map.argdown) with `just map-export`. Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks. Click to enlarge.* <!-- TODO: add docs/assets/argument-map.png after the run -->
+
+**Licence note.** The essay (first published 1896) is in the public domain; the corpus text is not covered by this repository's AGPL-3.0 licence.
+
+---
 
 > [!WARNING]
 > Early development.
