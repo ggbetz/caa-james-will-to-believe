@@ -1,19 +1,450 @@
 /*
   Argument map: central claims, argument gists, dialectical structure.
   Owned by: mapper. Included from main.argdown.
-  Reference example: method/examples/censorship/reconstructions/map.argdown
+  Scope: §§I–X (corpus ll.11–117), cross-linked with
+  work/annotations/james_will-to-believe.yml.
+
+  HELD OUT (no entailment; re-add only if a reconstruction declares the relation) — edge → reason:
+  - [James's Thesis] +> [Right to believe]: thesis alone does not entail the right; drawn argument-mediated via <Right to believe on live options> (premise (1) / conclusion (8), identity).
+  - [Forced speculative options probable] +> [Undecidable forced options exist]: probable does not entail exist; via <Existence of forced options from improbability> (premise (1) / conclusion (7), identity).
+  - [Forced speculative options probable] +> [James's Thesis]: premise (1) of existence-of-forced-options-from-improbability; no declared relation to the thesis.
+  - <Moral questions decided by heart> +> [Undecidable forced options exist]: the moral case instantiating the existence condition (l.95); not annotated, not declared.
+  - <Universe is a Thou> +> [Right to believe]: not declared (conclusion bears on the rule's irrationality); via <Right to believe on live options>.
+  - [James's Thesis] +> [Freedom covers only living options]: the in-concreto scope is the thesis applied; entailment not declared.
+  - <Clifford's error-avoidance is passional> +> [Non-intellectual nature influences convictions]: ruled out; normative conclusion does not entail the factual influence claim.
+
+  OPEN (hypothesised, no declared relation):
+  - [Pure intellect settles opinions] -> [Clifford's Evidentialism]: neither entailment nor incompatibility declared or derivable.
+
+  POSITIONING (RFC 0001, work/rfcs/): [Dogmatic ground] is the ground the essay assumes, no edges from it; [Empiricist vs. absolutist faith in truth] and the §VI anti-absolutism cluster stand without edges into [James's Thesis]; connect to the core only via grounded edges.
+
+  §VIII: <Sceptical balance for non-forced options> is a concession delimiting the thesis, not a reason against it (it addresses the hearers' fear, l.85) — no edge. [Judging mind vs. discovery] (l.89) qualifies the recommendation (wise for the judging mind, less so for discovery): scoping refinement, not an entailment — no edge. [Forced speculative options?] is the question the section poses, not truth-apt: no grounded edge; its answer arrives argument-mediated via <Existence of forced options from improbability> (see HELD OUT).
 */
 
 /*******************************/
 /***      Central Claims     ***/
 /*******************************/
 
-[Stub]: This map has not been initialized yet — replace this placeholder with the project's central claims, argument gists, and argument map, following method/examples/censorship/reconstructions/map.argdown. {isInMap: false}
+[Right to believe]: We have the right to adopt a believing attitude in religious matters even when our logical intellect has not been coerced.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-right-to-believe"
+}
+
+[Live vs. dead hypothesis]: An hypothesis is live when it appeals as a real possibility to the thinker to whom it is proposed, and dead when it makes no such appeal.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-live-dead-hypothesis"
+}
+
+[Liveness is relational]: Whether a hypothesis is live or dead is not an intrinsic property of the hypothesis but a relation to the individual thinker, measured by his willingness to act.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-liveness-relational"
+}
+
+[Option taxonomy]: Options may be living or dead, forced or avoidable, momentous or trivial; an option is a genuine option when it is of the forced, living, and momentous kind.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-option-taxonomy"
+}
+
+[Will Cannot Directly Create Belief]: The will cannot directly make us believe matters of fact or relations of ideas.
+
+[Clifford's Evidentialism]: It is wrong always, everywhere, and for every one, to believe anything upon insufficient evidence.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-clifford-evidentialism"
+}
+
+[Pure intellect settles opinions]: Our opinions are settled by pure intellect alone, once wish, will, and sentimental preference have been set aside.
+
+[Non-intellectual nature influences convictions]: Our non-intellectual nature does influence our convictions: passional tendencies may run before belief, and only passional tendencies that come after it are too late for the fair.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-non-intellectual-influence"
+}
+
+[James's Thesis]: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-james-thesis"
+      - "C-thesis-restated"
+}
 
 /*******************************/
 /***     Argument Gists      ***/
 /*******************************/
 
+<Liveness as willingness to act>: Because the Mahdi hypothesis makes no electric connection with us while being alive for an Arab, and liveness in an hypothesis is measured by the thinker's willingness to act, whether a hypothesis is live or dead is a relation to the individual thinker, not an intrinsic property.
+
+<Impotence of the will over belief>: Because we are absolutely impotent to believe, by any effort of will or wish, that Lincoln's existence is a myth, that we are well while roaring with rheumatism, or that two dollar bills are a hundred dollars, the will cannot directly make us believe matters of fact or relations of ideas.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-impotence-of-will"
+}
+
+<Pascal's Wager>: Because staking one's all on God's existence risks at most a finite loss against the possibility of an infinite gain, one ought to stake on God's existence and take means (holy water, masses) that will bring belief and stupefy one's scruples.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-pascal-wager"
+}
+
+<Wager needs a live option>: Because Pascal's logic would serve the Mahdi's letter as well and no tendency to act on masses and holy water exists in the unbeliever, the option Pascal's wager offers the will is not a living option and its logic leaves the unbeliever unmoved.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-pascal-criticism"
+}
+
+<Scientific ethos against voluntary belief>: Because the edifice of the physical sciences was reared on disinterested moral lives, patience and submission to the icy laws of outer fact, the whole system of scientific loyalties goes dead against tolerating voluntary belief, and those bred in the school of science write as if the incorruptibly truthful intellect ought to prefer bitterness and unacceptableness.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-scientific-ethos"
+}
+
+<Pure intellect does not settle creeds>: Because our willing nature—fear and hope, prejudice and passion, imitation and partisanship, the circumpressure of our caste and set (what Balfour calls 'authority')—has for the most part made our hypotheses dead or alive for us, and we hold most of our beliefs on the prestige of the opinions rather than on insight, the assumption that pure intellect settles our opinions flies quite as directly in the teeth of the facts as the assumption that will settles them.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-pure-intellect-refutation"
+}
+
+<Leaving open is a passional decision>: Because, under such circumstances, to say "Do not decide, but leave the question open" is itself a passional decision, just like deciding yes or no, and is attended with the same risk of losing the truth, our passional nature must, and not merely may, decide a genuine option that cannot be decided on intellectual grounds.
+
 /*******************************/
 /***      Argument Map       ***/
 /*******************************/
+
+// Central target of the essay (preface, ll.7–9).
+
+[Right to believe]
+  <- <Scientific ethos against voluntary belief> // annotated: A-scientific-ethos attacks C-right-to-believe
+  <- [Clifford's Evidentialism] // annotated: C-clifford-evidentialism attacks C-right-to-believe; grounded by the deontic conflict declared on conclusion (8) of right-to-believe-on-live-options
+
+<Duty to mankind forbids credulity>: Because belief given to unproved and unquestioned statements for the solace and private pleasure of the believer is a stolen pleasure, sinful in defiance of our duty to mankind — the duty to guard ourselves from such beliefs as from a pestilence which may shortly master our own body and then spread to the rest of the town — it is wrong always, everywhere, and for every one, to believe anything upon insufficient evidence.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-clifford-duty-to-mankind"
+}
+  +> [Clifford's Evidentialism] // Clifford's own justification of his principle (§II l.41); grounded: conclusion (4), identity (duty-to-mankind-forbids-credulity)
+
+# §I Technical groundwork (ll.11–23)
+
+[Live vs. dead hypothesis]
+  +> <Liveness as willingness to act> // premise (1), identity (liveness-as-willingness-to-act)
+
+[Liveness is relational]
+  <+ <Liveness as willingness to act>
+
+[Option taxonomy]
+
+# §II Psychology of belief, first side (ll.25–41)
+
+[Will Cannot Directly Create Belief]
+  <+ <Impotence of the will over belief>
+
+[Opinions modifiable at will]: Our opinions, which are made up of matters of fact and relations between ideas, can be directly modified at will.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-opinions-modifiable-at-will"
+}
+
+[Will Cannot Directly Create Belief]
+  -> [Opinions modifiable at will]
+
+<Wager needs a live option>
+  <+ [Liveness is relational]
+
+<Pascal's Wager>
+  <- <Wager needs a live option> // annotated: A-pascal-criticism attacks A-pascal-wager; held out (unreconstructed): best read as an undercut of the wager's living-option presupposition (wager-needs-a-live-option (8)), not a plain contrary of its conclusion
+
+# §III–IV Refutation of pure intellectualism, thesis (ll.43–55)
+
+// [Pure intellect settles opinions] is the objectors' implicit assumption
+// (l.45), which underpinned their objection; the refutation attacks it.
+// Open edges: see head block.
+
+[Pure intellect settles opinions]
+
+<Pure intellect does not settle creeds>
+  -> [Pure intellect settles opinions]
+  +> [Non-intellectual nature influences convictions] // grounded: conclusion (7) of refutation-of-pure-intellectualism
+
+<Leaving open is a passional decision>
+  <+ [Non-intellectual nature influences convictions] // grounded: premise (1) of leaving-open-is-a-passional-decision
+  +> [James's Thesis] // grounded: conclusion (7), identity
+
+[James's Thesis]
+
+// §V positioning: [Dogmatic ground] is the ground the essay assumes, not a
+// premise of a stated argument; the two-ways contrast and the §VI cluster
+// are positioning (RFC 0001) — see the head block.
+
+[Dogmatic ground]: We deliberately make the postulate that there is truth and that it is the destiny of our minds to attain it, leaving systematic philosophical scepticism altogether out of account.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-dogmatic-ground"
+}
+
+[Empiricist vs. absolutist faith in truth]: The faith that truth exists and that our minds can find it may be held in two ways: absolutists say we not only can attain to knowing truth but can know when we have attained to knowing it, while empiricists think that although we may attain it, we cannot infallibly know when.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-empiricist-absolutist-ways"
+}
+
+<Absolutist conviction>: Because the history of opinions shows that the absolutist tendency has had everything its own way in philosophy, each school's happiness consisting in the conviction that by it bottom-certitude has been attained (elaborated in scholastic 'objective evidence'), and even the greatest empiricists are only empiricists on reflection and, left to their instincts, dogmatize like infallible popes (the Cliffords believing so completely in an anti-christian order of the universe that Christianity is a dead hypothesis from the start), absolutist conviction pervades philosophy and is our instinctive default. // annotated: A-absolutist-conviction; a possible attack of the diagnosis on [Clifford's Evidentialism] is not annotated (the §VII attack A-clifford-error-avoidance-passional covers that reading)
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-absolutist-conviction"
+}
+  +> [Absolutism is our instinctive default] // conclusion (5), identity (absolutist-conviction)
+
+[Absolutism is our instinctive default]: The absolutist tendency has had everything its own way in philosophy, each school's happiness consisting in the conviction that by it bottom-certitude has been attained (elaborated in scholastic 'objective evidence'); even the greatest empiricists are only empiricists on reflection and, left to their instincts, dogmatize like infallible popes. // sociological diagnosis (l.63); conclusion of <Absolutist conviction>, kept apart from the way-of-knowing contrast [Empiricist vs. absolutist faith in truth]
+
+[We know when we know]: Of some things we feel that we are certain: we know, and we know that we do know — we not only can attain to knowing truth, but can know when we have attained to knowing it. // l.63, the absolutist way-of-knowing conviction
+  +> <Absolutist conviction> // premise (1), identity (absolutist-conviction)
+
+// §VI anti-absolutism (ll.67–73); §V positioning and the held-out/open
+// edges: see the head block.
+
+<No concrete test of truth>: Because no concrete test of what is really true has ever been agreed upon (criteria ranging from revelation, the consensus gentium and the instincts of the heart to clear and distinct ideas, common sense and the forms of synthetic judgment), and the much lauded objective evidence is never triumphantly there but a mere aspiration or Grenzbegriff, the claim that certain truths now possess objective certitude is only one more subjective opinion added to the lot.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-no-concrete-test"
+}
+
+<Objective certitude rejected>: Because objective evidence and certitude are doubtless very fine ideals to play with but are nowhere found on this moonlit and dream-visited planet, and no proposition ever regarded by any one as evidently certain has not either been called a falsehood or had its truth sincerely questioned by some one else, the reflective man must treat his instinctive absolutism as a weakness of our nature from which we must free ourselves, if we can.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-reject-objective-certitude"
+}
+  <+ <No concrete test of truth> // annotated: A-no-concrete-test supports A-reject-objective-certitude
+  -> [We know when we know] // annotated: A-reject-objective-certitude attacks A-absolutist-conviction; grounded: conclusion (4) -> [We know when we know] (objective-certitude-rejected); attack on a supporter (premise) of <Absolutist conviction>
+
+<Empiricist theory of knowledge>: Because when as empiricists we give up the doctrine of objective certitude we do not thereby give up the quest or hope of truth itself — we still pin our faith on its existence and believe we gain an ever better position towards it by continuing to roll up experiences and think, the strength of our view lying not in principles but in the outcome — if the total drift of thinking continues to confirm an hypothesis, that is what we mean by its being true, so the passional and non-intellectual factors of belief are compatible with, and constitutive of, the quest of truth.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-empiricist-theory-of-knowledge"
+}
+  +> [Passional origin does not disqualify belief] // annotated: A-empiricist-theory-of-knowledge supports C-passional-origin-ok; grounded: conclusion (6), identity (empiricist-theory-of-knowledge)
+
+[Passional origin does not disqualify belief]: Not where a belief comes from but what it leads to is to decide: it matters not to an empiricist from what quarter an hypothesis may come to him — passion may have whispered or accident suggested it — but if the total drift of thinking continues to confirm it, that is what he means by its being true.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-passional-origin-ok"
+}
+
+// §VII the two laws (ll.77–79)
+
+<Two separable laws of belief>: Because although believing truth A incidentally escapes falsehood B, it hardly ever happens that merely disbelieving B necessarily yields believing A — we may fall into other falsehoods C or D, or escape B by believing nothing at all — the commandment to know the truth and the commandment to avoid error are two materially different and separable laws, not two ways of stating an identical commandment.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-two-separable-laws"
+}
+
+[Feelings of duty are passional]: Our feelings of duty about either truth or error are in any case only expressions of our passional life.
+
+<Clifford's error-avoidance is passional>: Because our feelings of duty about truth or error are only expressions of our passional life, and Clifford's 'better go without belief forever than believe a lie' merely shows his own preponderant private horror of becoming a dupe — like a general telling his soldiers it is better to keep out of battle forever than to risk a single wound — Clifford's choice of error-avoidance over truth-seeking is itself a passional choice rather than a rationally compelled one.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-clifford-error-avoidance-passional"
+}
+  <+ <Two separable laws of belief> // annotated: A-two-separable-laws supports A-clifford-error-avoidance-passional; grounded: [Two laws are separable] +> [Clifford chooses error-avoidance] (two-separable-laws-of-belief)
+  <+ [Feelings of duty are passional] // premise, restated as claim
+  -> [Clifford's Evidentialism] // annotated: A-clifford-error-avoidance-passional attacks C-clifford-evidentialism; grounded: conclusion (7) [Sometimes right to believe on insufficient evidence] -> [Clifford's Evidentialism] (cliffords-error-avoidance-is-passional)
+
+// §VIII scope restriction (ll.83–91)
+
+<Sceptical balance for non-forced options>: Because in scientific questions the option between losing truth and gaining it is not momentous, the hypotheses are hardly living (at any rate not for us spectators) and the choice between believing truth or falsehood is seldom forced, we can save ourselves from any chance of believing falsehood by not making up our minds at all till objective evidence comes, so sceptical balance is the absolutely wise attitude there — we keep weighing reasons pro et contra with an indifferent hand. // annotated: A-sceptical-balance
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-sceptical-balance"
+}
+
+// Scope note: see head block.
+
+[Judging mind vs. discovery]: For the purely judging mind sceptical indifference is the wise attitude; for purposes of discovery it is less highly recommended, since science would be far less advanced had the passionate desires of individuals to get their own faiths confirmed been kept out of the game. // qualification of <Sceptical balance for non-forced options> (l.89); no edge, see head block
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-judging-vs-discovery"
+}
+
+[Forced speculative options?]: Are there not somewhere forced options in our speculative questions, and can we (as men interested at least as much in positively gaining truth as in merely escaping dupery) always wait with impunity till the coercive evidence shall have arrived?
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-forced-speculative-options"
+}
+
+[Forced speculative options probable]: It is a priori improbable that truth should be so nicely adjusted to our needs and powers that we can always wait with impunity till the coercive evidence arrives.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-forced-options-probable"
+}
+
+[Undecidable forced options exist]: Somewhere there are forced options in our speculative questions that cannot be decided on intellectual grounds and that we cannot always wait with impunity to leave open till the coercive evidence shall have arrived — the existence condition of the thesis.
+
+<Existence of forced options from improbability>: Because it is a priori improbable that truth should be so nicely adjusted to our needs and powers that we can always wait with impunity till the coercive evidence arrives, and no evidence attests such an adjustment, we cannot always wait with impunity in our speculative questions — somewhere leaving the question open till the coercive evidence arrives costs the truth, and where waiting costs the truth the option is a forced option and cannot be decided on intellectual grounds.
+  <+ [Forced speculative options probable] // premise (1), identity (existence-of-forced-options-from-improbability)
+  +> [Undecidable forced options exist] // conclusion (7), identity
+
+<Evenness of evidence improbable>: Because in the great boarding-house of nature the cakes and the butter and the syrup seldom come out so even and leave the plates so clean, it seems a priori improbable that truth should be so nicely adjusted to our needs and powers that we can always wait with impunity for coercive evidence.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-boarding-house-evenness"
+}
+  +> [Forced speculative options probable] // grounded: conclusion (7), identity (evenness-of-evidence-improbable); annotated: A-boarding-house-evenness supports C-forced-options-probable
+
+# §IX Moral questions and self-verifying faith (ll.93–99)
+
+// Two supporting lines for the thesis (synopsis D.1); the co-operation cases
+// of ll.98 are folded into <Self-verifying personal faith> (coarse scale).
+
+<Moral questions decided by heart>: Because a moral question is a question not of what sensibly exists but of what is good, or would be good if it did exist, and science can tell us only what exists, the question whether there is a realm of moral reality is decided by our heart, not by our pure intellect; moral scepticism can no more be refuted or proved by logic than intellectual scepticism can, and each of us adopts his attitude with his whole nature.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-moral-questions-heart-decides"
+}
+  +> [James's Thesis] // annotated: A-moral-questions-heart-decides supports C-james-thesis; grounded: [Moral reality decided by heart] +> [James's Thesis] (moral-questions-decided-by-heart)
+
+<Self-verifying personal faith>: Because whether you like me depends in countless instances on whether I meet you half-way with trust and expectation — previous faith in your liking's existence makes your liking come — and the man who gains promotions and boons is the one who discounts them and takes risks for them in advance, and wherever a desired result is achieved by the cooperation of many independent persons (government, army, commerce, ship, college, team) its existence is a pure consequence of their precursive faith in one another, the desire for a certain kind of truth here brings about that special truth's existence; where faith in a fact can help create the fact, it would be an insane logic which should say that faith running ahead of scientific evidence is the 'lowest kind of immorality' into which a thinking being can fall.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-selfverifying-faith"
+}
+  <+ [Faith helps create its fact] // premise, restated as claim
+  +> [Faith based on desire is lawful] // conclusion (3), identity (self-verifying-personal-faith)
+
+[Faith based on desire is lawful]: In truths dependent on our personal action, faith based on desire is certainly a lawful and possibly an indispensable thing.
+  +> [James's Thesis] // grounded: the l.103 restatement of the thesis (self-verifying-personal-faith)
+  -> [Clifford's Evidentialism] // grounded: where faith helps create its fact, the sufficient-evidence rule condemns as 'lowest kind of immorality' the very faith that is here lawful (self-verifying-personal-faith); annotated: A-selfverifying-faith attacks C-clifford-evidentialism
+
+[Faith helps create its fact]: There are cases where a fact cannot come at all unless a preliminary faith exists in its coming.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-fact-needs-precursive-faith"
+}
+
+# §X The religious hypothesis as genuine option (ll.101–117)
+
+// <Right to believe on live options> closes the right-to-believe line; its
+// §X sub-lines stand as separate nodes matching the annotated items.
+
+[Two-branch religious hypothesis]: Religion says essentially two things: that the best things are the more eternal things, the things in the universe that throw the last stone ('Perfection is eternal'), an affirmation which cannot yet be verified scientifically at all, and that we are better off even now if we believe this first affirmation to be true.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-religious-hypothesis-two-branches"
+}
+
+[Childish cases objection]: But now, it will be said, these are all childish human cases, and have nothing to do with great cosmical matters, like the question of religious faith.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-childish-cases-objection"
+}
+
+<Scepticism is option of risk>: Because if the religious hypothesis be possibly true, it offers a momentous option — we gain even now a vital good by believing and lose it by not believing — and we cannot escape the issue by remaining sceptical and waiting for more light, since that avoids error only if religion be untrue but loses the good just as certainly as positive disbelief, scepticism is not avoidance of option but the option of a particular kind of risk; preaching scepticism as a duty until 'sufficient evidence' be found tells us to yield to our fear of error rather than to our hope of truth — intellect with one passion laying down its law.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-scepticism-option-of-risk"
+}
+  <+ [Two-branch religious hypothesis] // premise: the vital-good branch
+  +> [Undecidable forced options exist] // grounded: [Sceptical duty is one passion's law] +> [Undecidable forced options exist] (scepticism-is-option-of-risk); the religious option instantiates the existence condition
+  -> [Clifford's Evidentialism] // annotated: A-scepticism-option-of-risk attacks C-clifford-evidentialism; the faith-vetoer's 'better risk loss of truth than chance of error' and the dupery symmetry (dupery through hope no worse than dupery through fear) attack the sufficient-evidence rule
+  -> [Childish cases objection] // annotated: A-scepticism-option-of-risk attacks C-childish-cases-objection
+
+<Universe is a Thou>: Because the more perfect and eternal aspect of the universe is represented in our religions as having personal form — the universe is no longer a mere It but a Thou if we are religious, and any relation possible from person to person might be possible here — evidence may be forever withheld unless we meet the hypothesis half-way, and a veto on our active faith might cut us off forever from making the gods' acquaintance; if the hypothesis is true in this part, pure intellectualism's veto on willing advances is an absurdity, and a rule of thinking that would absolutely prevent us from acknowledging certain kinds of truth if those kinds of truth were really there is an irrational rule.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-universe-thou"
+}
+  <+ [Two-branch religious hypothesis] // premise: the personal-form branch
+  -> [Clifford's Evidentialism] // annotated: A-universe-thou attacks C-clifford-evidentialism; a veto on active faith is illogical where the universe is a Thou; grounded: [Agnostic veto is irrational] -> [Clifford's Evidentialism] (universe-is-a-thou)
+
+[Right to believe in abstracto]: In abstracto, we have the right to believe at our own risk any hypothesis that is live enough to tempt our will — the l.115 restatement of the right, addressed to those who still shrink from granting it.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-right-to-believe-restated"
+}
+
+<Misapprehension reply>: Because those who still shrink from granting in abstracto the right to believe at their own risk any hypothesis that is live enough to tempt their will are applying the freedom to 'believe what we will' to some dead patent superstition — the schoolboy's faith that believes what one 'knows ain't true' — while the freedom, taken in concreto, covers only living options which the intellect of the individual cannot by itself resolve, and living options never seem absurdities to him who has them to consider, this is misapprehension.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-misapprehension-reply"
+}
+  <+ [Freedom covers only living options] // annotated: C-in-concreto-scope supports A-misapprehension-reply; premise (3), identity (misapprehension-reply)
+  +> [Right to believe in abstracto] // annotated: A-misapprehension-reply supports C-right-to-believe-restated; grounded: declared +> [Right to believe in abstracto] (misapprehension-reply)
+
+[Freedom covers only living options]: In concreto, the freedom to believe can only cover living options which the intellect of the individual cannot by itself resolve; and living options never seem absurdities to him who has them to consider.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-in-concreto-scope"
+}
+
+<Waiting for evidence is fantastical>: Because the religious question as it really puts itself to concrete men comes with a command to put a stopper on our heart, instincts and courage and wait, acting meanwhile as if religion were not true, till doomsday or till intellect and senses have raked in evidence enough — the queerest idol ever manufactured in the philosophic cave — and if we are empiricists, believing that no bell in us tolls to let us know for certain when truth is in our grasp, waiting for the bell is a piece of idle fantasticality while we act, taking our life in our hands, whether we wait or believe, we may as well believe; the waiting rule is fantasticality in speculative as well as in practical things.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-waiting-fantasticality"
+}
+  +> [Right to believe in abstracto] // annotated: A-waiting-fantasticality supports C-right-to-believe-restated; grounded: declared +> [Right to believe in abstracto] (waiting-for-evidence-is-fantastical)
+  -> [Clifford's Evidentialism] // annotated: A-waiting-fantasticality attacks C-clifford-evidentialism; grounded: [Mental freedom in speculative things] -> [Clifford's Evidentialism] (waiting-for-evidence-is-fantastical)
+
+// Footnote 4 (corpus l.131, annotation S-footnotes): forbidding belief
+// forbids religious action too.
+
+<Belief is measured by action>: Because belief is measured by action, he who forbids us to believe religion to be true necessarily also forbids us to act as we should if we did believe it to be true, and the whole defence of religious faith hinges upon action — if the action required or inspired by the religious hypothesis were in no way different from that dictated by the naturalistic hypothesis, religious faith would be a pure superfluity and controversy about its legitimacy idle trifling, but the religious hypothesis gives to the world an expression which specifically determines our reactions, making them in a large part unlike what they might be on a purely naturalistic scheme of belief.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-belief-measured-by-action"
+}
+  +> <Waiting for evidence is fantastical> // annotated: A-belief-measured-by-action supports A-waiting-fantasticality (footnote 4); relations-unchecked (argument not reconstructed)
+
+<Leap in the dark>: Because in all important transactions of life we have to take a leap in the dark — standing still on the mountain pass in the whirling snow means freezing to death, the wrong road means being dashed to pieces, and we do not certainly know whether there is a right one — the riddles of the Sphinx we must deal with as it seems good to us: act for the best, hope for the best, and take what comes; if death ends all, we cannot meet death better.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "A-leap-in-the-dark"
+}
+  +> [Right to believe in abstracto] // annotated: A-leap-in-the-dark supports C-right-to-believe-restated; grounded: declared +> [Right to believe in abstracto] (leap-in-the-dark)
+
+<Right to believe on live options>: Because somewhere there are forced options in our speculative questions that cannot be decided on intellectual grounds and that we cannot always wait with impunity to leave open, and the religious question as it puts itself to concrete men is one of these — a momentous and living option that scepticism does not escape but takes as a particular kind of risk — our passional nature not only lawfully may, but must, decide it; and since whatever it is lawful for our passional nature to do in deciding an option between propositions we have the right to do, we have the right to adopt a believing attitude in religious matters even when our logical intellect has not been coerced.
+  <+ [James's Thesis] // premise (1), identity (right-to-believe-on-live-options)
+  <+ [Option taxonomy] // premise (3), identity (right-to-believe-on-live-options)
+  +> [Right to believe] // conclusion (8), identity

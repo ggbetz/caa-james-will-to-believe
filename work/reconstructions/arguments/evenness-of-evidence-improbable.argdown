@@ -1,0 +1,21 @@
+/*
+  Reconstruction of §VIII (corpus l.91): evenness of evidence improbable.
+  Map: <Evenness of evidence improbable> +> [Forced speculative
+  options probable]. Conclusion is the map claim verbatim (identity
+  grounds the support edge). Unexpressed premises (3), (5) marked
+  implicit. Least sure: (5), the suspicion principle read as an a
+  priori improbability judgment; and (3), the bridging that identifies
+  truth-niceness with boarding-house evenness.
+*/
+
+<Evenness of evidence improbable> {implicit_premises: [3, 5]}
+
+(1) We may be interested at least as much in positively gaining truth as in merely escaping dupery.
+(2) The question therefore arises whether we can always wait with impunity till the coercive evidence shall have arrived.
+(3) To answer that question affirmatively — to hold that we can always wait with impunity till the coercive evidence arrives — is to hold that the truth is so nicely adjusted to our needs and powers as that: a case of things coming out so even as to leave the plates clean. // presupposed by the subsumption: affirmative answer = truth-niceness = such evenness
+(4) In the great boarding-house of nature, the cakes and the butter and the syrup seldom come out so even and leave the plates so clean.
+(5) We should view such evenness — things coming out so even as to leave the plates clean — with scientific suspicion if we saw it. // principle implicit in the passage: perfect evenness is to be regarded as improbable
+-- {"from": [4, 5], "scheme": "subsumption under the suspicion principle: observed non-evenness grounds a priori improbability of evenness"} --
+(6) In nature it is a priori improbable that matters come out so even as to leave the plates clean.
+-- {"from": [1, 2, 3, 6], "scheme": "a priori probability subsumption: the instance inherits the improbability of the generalization"} --
+(7) [Forced speculative options probable]: It is a priori improbable that truth should be so nicely adjusted to our needs and powers that we can always wait with impunity till the coercive evidence arrives.

@@ -1,0 +1,26 @@
+/*
+  Reconstruction of §VIII (corpus l.91): the a priori bridge from the
+  improbability claim to the existence condition. The direct entailment
+  [Forced speculative options probable] +> [Undecidable forced options
+  exist] does NOT hold (probable does not entail exist), so no such
+  relation is declared; the existence claim is instead supported by this
+  argument, whose bridging premise makes the a priori verdict do the work.
+  Unexpressed premises (2), (3), (6) marked implicit. Least sure: (2), the
+  a-priori-verdict bridge (a priori improbability plus absence of evidence
+  is taken to settle the question against the accommodation) — James's own
+  weak point, faithfully exposed; and (6), the taxonomy bridge from
+  costly waiting to forced, intellectually undecidable options.
+*/
+
+<Existence of forced options from improbability> {implicit_premises: [2, 3, 6]}
+
+(1) [Forced speculative options probable]: It is a priori improbable that truth should be so nicely adjusted to our needs and powers that we can always wait with impunity till the coercive evidence arrives.
+(2) If it is a priori improbable that truth is so nicely adjusted to our needs and powers that we can always wait with impunity, and no evidence attests the adjustment, then the truth is not so nicely adjusted to our needs and powers that we can always wait with impunity. // bridging principle: a priori improbability of a universal accommodation built into the nature of truth, with no countervailing evidence, settles the question against the accommodation
+(3) No evidence attests that truth is so nicely adjusted to our needs and powers that we can always wait with impunity. // the §VIII question is raised and answered a priori; the coercive evidence has not arrived
+-- {"from": [1, 2, 3], "scheme": "modus ponens with the a-priori-verdict bridge"} --
+(4) The truth is not so nicely adjusted to our needs and powers that we can always wait with impunity.
+-- {"from": [4], "scheme": "negation of a universal: not-always implies somewhere-not"} --
+(5) We cannot always wait with impunity in our speculative questions: somewhere, leaving the question open till the coercive evidence shall have arrived is not without cost.
+(6) Wherever leaving an option open till the coercive evidence arrives is not without cost, the option is a forced option — there is no standing place outside the alternative, since refusing to choose loses the truth — and it cannot be decided on intellectual grounds, the coercive evidence not having arrived. // taxonomy bridge (§I l.19: a forced option leaves no possibility of not choosing)
+-- {"from": [5, 6], "scheme": "subsumption under the taxonomy of forced options"} --
+(7) [Undecidable forced options exist]: Somewhere there are forced options in our speculative questions that cannot be decided on intellectual grounds and that we cannot always wait with impunity to leave open till the coercive evidence shall have arrived — the existence condition of the thesis.

@@ -1,0 +1,28 @@
+/*
+  Reconstruction of §VII (corpus l.77): the two commandments are separable
+  laws. Concludes the separability claim; the final clause ("by choosing
+  between them we may color our whole intellectual life... or treat the
+  avoidance of error as more imperative") restates l.79, which feeds
+  <Clifford's error-avoidance is passional> (map edge <+ <Two separable
+  laws of belief>, annotated: A-two-separable-laws supports
+  A-clifford-error-avoidance-passional). Unexpressed premise (4) marked
+  implicit: the declared +> [Clifford chooses error-avoidance]
+  does not follow from separability alone, so Clifford's exhortation to the
+  latter course (l.79) is an explicit textual premise (5) and the
+  conclusion carries the exhortation clause. Least sure: (4), the bridge
+  from 'coming apart in obedience' to 'two materially different laws'
+  (conceivably two aspects of one law that nonetheless come apart in
+  application).
+*/
+
+<Two separable laws of belief> {implicit_premises: [4]}
+
+(1) Although it may indeed happen that when we believe the truth A, we escape as an incidental consequence from believing the falsehood B, it hardly ever happens that by merely disbelieving B we necessarily believe A.
+(2) We may in escaping B fall into believing other falsehoods, C or D, just as bad as B; or we may escape B by not believing anything at all, not even A.
+-- {"from": [1, 2], "scheme": "asymmetry of obedience: obeying the truth-chase carries error-avoidance only incidentally; obeying error-avoidance carries the truth-chase hardly ever"} --
+(3) The command to know the truth and the command to avoid error can come apart in obedience: obeying the second does not in general carry the first with it, while obeying the first carries the second only incidentally.
+(4) Two commandments such that obeying one does not in general carry the other with it are two materially different laws, not two ways of stating an identical commandment. // bridging principle: separability in obedience shows material distinctness
+(5) Clifford, in the instructive passage which James has quoted, exhorts us to the latter course: believe nothing, he tells us, keep your mind in suspense forever, rather than by closing it on insufficient evidence incur the awful risk of believing lies. // textual premise, corpus l.79
+-- {"from": [3, 4, 5], "scheme": "modus ponens with the distinctness bridge, plus the textual identification of Clifford's choice with the latter course"} --
+(6) [Two laws are separable]: We must know the truth, and we must avoid error — these are two materially different and separable laws, not two ways of stating an identical commandment; and by choosing between them we may end by coloring differently our whole intellectual life: we may regard the chase for truth as paramount and the avoidance of error as secondary, or we may treat the avoidance of error as more imperative and let truth take its chance — and Clifford, in the instructive passage quoted, exhorts us to precisely this latter course.
+  +> [Clifford chooses error-avoidance] // Clifford's exhortation is the choice of the error-avoidance law as the more imperative (l.79, now premise (5) and a clause of the conclusion); annotated: A-two-separable-laws supports A-clifford-error-avoidance-passional

@@ -1,0 +1,24 @@
+/*
+  Reconstruction of §I (corpus l.13): the Mahdi example. Concludes the map
+  claim [Liveness is relational] verbatim. The l.13 definition [Live vs.
+  dead hypothesis] is added as premise (1) (mapper change request
+  resolved): it is the criterion by which the Mahdi case is classified as
+  dead for us and alive for the Arab, so the classification step (1),(2) ⊢
+  (3) is an explicit subsumption and the claim node is no longer an
+  argument-file orphan. The variance step and the measurement step are
+  text-stated; the bridging principle (4) is marked implicit (the text
+  draws the conclusion from the example rather than stating the principle).
+  Least sure: none — the passage is deliberately definitional; (4) is the
+  only added element.
+*/
+
+<Liveness as willingness to act> {implicit_premises: [4]}
+
+(1) [Live vs. dead hypothesis]: An hypothesis is live when it appeals as a real possibility to the thinker to whom it is proposed, and dead when it makes no such appeal.
+(2) If I ask you to believe in the Mahdi, the notion makes no electric connection with your nature — it refuses to scintillate with any credibility at all. To an Arab, however, the hypothesis is among the mind's possibilities: it is alive.
+-- {"from": [1, 2], "scheme": "subsumption: the Mahdi case instantiates the l.13 definitions of live and dead"} --
+(3) The Mahdi hypothesis is dead for us and alive for the Arab: the same hypothesis differs in liveness from thinker to thinker while remaining the same hypothesis. // argument from variance
+(4) What varies with the thinker while the hypothesis itself remains the same is not an intrinsic property of the hypothesis but a relation to the individual thinker. // bridging principle drawn from the example
+(5) Deadness and liveness in an hypothesis are measured by the thinker's willingness to act: the maximum of liveness means willingness to act irrevocably — practically, that means belief — and there is some believing tendency wherever there is willingness to act at all.
+-- {"from": [3, 4, 5], "scheme": "conjunction: variance (3, 4) plus the measurement (5)"} --
+(6) [Liveness is relational]: Whether a hypothesis is live or dead is not an intrinsic property of the hypothesis but a relation to the individual thinker, measured by his willingness to act.

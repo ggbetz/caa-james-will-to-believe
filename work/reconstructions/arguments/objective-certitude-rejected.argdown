@@ -1,0 +1,34 @@
+/*
+  Reconstruction of §VI (corpus ll.67–69): the reflective course against
+  instinctive absolutism. Premise (1) is the map claim [Certitude
+  conviction is one more subjective opinion] verbatim — its identity with
+  the conclusion of <No concrete test of truth> grounds the map's
+  <+ <No concrete test of truth> edge. The map edge -> <Absolutist
+  conviction> (annotated: A-reject-objective-certitude attacks
+  A-absolutist-conviction) is grounded by the declared contrary relation
+  below: the final conclusion's "objective evidence and certitude are ...
+  nowhere found on this moonlit and dream-visited planet" is not both true
+  with the absolutist way-of-knowing conviction [We know when we know]
+  ("we know, and we know that we do know", l.63), a premise of <Absolutist
+  conviction> — a mapped claim node (map, §VI), the attack edge below
+  grounded on it. Honest judgment: the prescription to free ourselves from
+  instinctive absolutism alone would NOT attack the diagnosis that
+  absolutism is our default (one can free oneself from a default); the
+  incompatibility lies in the way-of-knowing conviction, and the final
+  conclusion carries it in its "nowhere found" clause. Note: James's
+  considered position (l.69) leaves one indefectibly certain truth and
+  abstract propositions of comparison standing, so "nowhere found" is
+  rhetorical hyperbole; as worded, the two claims cannot both be true.
+  Unexpressed premise (3) marked implicit. Least sure: (3), the bridge
+  from 'cannot be espoused' to 'must be treated as a weakness to free
+  ourselves from'.
+*/
+
+<Objective certitude rejected> {implicit_premises: [3]}
+
+(1) [Certitude conviction is one more subjective opinion]: Our practical conviction that our evidence is of the real objective brand is itself only one more subjective opinion added to the lot.
+(2) Apart from abstract propositions of comparison, we find no proposition ever regarded by any one as evidently certain that has not either been called a falsehood, or at least had its truth sincerely questioned by some one else.
+(3) Where the claimed certitude is nowhere found — the conviction that one's evidence is objective being itself only one more subjective opinion, and no proposition's evident certainty going unchallenged — holding any opinion as if it never could be reinterpretable or corrigible is a tremendously mistaken attitude, and absolutist conviction cannot be espoused and indorsed by reflective students of philosophy. // bridging premise: the untenability of the absolutist course
+-- {"from": [1, 2, 3], "scheme": "modus ponens: the absolutist course being untenable, the reflective alternative remains"} --
+(4) [Free ourselves from absolutism]: The reflective man must treat his instinctive absolutism as a weakness of our nature from which we must free ourselves, if we can: objective evidence and certitude are doubtless very fine ideals to play with, but are nowhere found on this moonlit and dream-visited planet.
+  -> [We know when we know] // "objective evidence and certitude are ... nowhere found on this moonlit and dream-visited planet" contradicts the way-of-knowing conviction "we know, and we know that we do know": if we know that we do know, certitude is found; annotated: A-reject-objective-certitude attacks A-absolutist-conviction

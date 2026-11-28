@@ -1,0 +1,14 @@
+# Showcase metadata (RFC 0015 §3).
+title: William James, "The Will to Believe"
+summary: >-
+  Annotation, argument map and reconstruction of William James's 1896 essay
+  "The Will to Believe", his defence of the right to believe on genuine
+  options that the intellect cannot decide, against Clifford's evidentialism.
+topics: [philosophy of religion, epistemology, ethics of belief, pragmatism]
+language: en
+authors: [{ name: Gregor Betz, role: principal }]
+license: CC-BY-4.0
+corpus:
+  james_will-to-believe.md:
+    citation: 'James, William. "The Will to Believe". In: The Will to Believe and Other Essays in Popular Philosophy. Longmans, Green, and Co., 1897.'
+    url: https://www.gutenberg.org/ebooks/26659

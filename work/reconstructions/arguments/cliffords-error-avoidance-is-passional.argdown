@@ -1,0 +1,33 @@
+/*
+  Reconstruction of §VII (corpus l.79): Clifford's error-avoidance is
+  passional. Map: <Clifford's error-avoidance is passional>
+  (annotation_ids A-clifford-error-avoidance-passional) -> [Clifford's
+  Evidentialism] (grounded by the declared contrary below); <+ [Feelings
+  of duty are passional] (premise (1)); <+ <Two separable laws of belief>
+  (grounded by [Two laws are separable] +> [Clifford chooses
+  error-avoidance] in two-separable-laws-of-belief); +> [Non-intellectual nature influences
+  convictions] (sketch edge, likely ungroundable: see report).
+  Unexpressed premises (3), (5) marked implicit. Least sure: (5), the
+  bridging principle that a law chosen only by passional preference
+  where reason is neutral cannot rationally bind every one. Conclusion
+  (7) is kept at full strength — weakening it to the comparative verdict
+  would break the declared -> [Clifford's Evidentialism] (a comparative
+  verdict does not exclude the sufficient-evidence rule), which grounds
+  the map attack edge — and (5)'s justification is strengthened from
+  l.79's comparative verdict ("I myself find it impossible to go with
+  Clifford"; Clifford "cannot imagine any one questioning its binding
+  force"), cited in (5)'s comment and reflected in its wording.
+*/
+
+<Clifford's error-avoidance is passional> {implicit_premises: [3, 5]}
+
+(1) [Feelings of duty are passional]: Our feelings of duty about either truth or error are in any case only expressions of our passional life.
+(2) [Clifford chooses error-avoidance]: Clifford's exhortation "Better go without belief forever than believe a lie!" merely shows his own preponderant private horror of becoming a dupe, like a general telling his soldiers that it is better to keep out of battle forever than to risk a single wound.
+(3) A choice that is driven only by a feeling of duty that is merely an expression of one's passional life --- a private horror slavishly obeyed --- is a passional choice rather than a rationally compelled one. // presupposed by James's contrast between slavishly obeyed fear and critical reflection on one's desires
+-- {"from": [1, 2, 3], "scheme": "subsumption: Clifford's exhortation as instance of a passional choice"} --
+(4) Clifford's choice of error-avoidance over truth-seeking --- treating the avoidance of error as more imperative than the chase for truth, so that one should believe nothing and keep the mind in suspense forever rather than incur the risk of believing lies --- is a passional choice rather than a rationally compelled one.
+(5) A law chosen only by passional preference — one passion whose binding force its holder cannot imagine anyone questioning — cannot, where reason is neutral between the laws, rationally bind every one; so those whose passional life weighs otherwise may rationally follow the opposite law. // least-sure bridging principle; justification from l.79's comparative verdict: Clifford "cannot imagine any one questioning its binding force" (the mark of a slavishly obeyed passion), while James, who shares the horror of being duped but weighs it against worse things, finds it "impossible to go with Clifford" — the felt necessity is one passion's verdict, not reason's, so it cannot bind every one
+(6) The opposite law is the chase for truth as paramount: the risk of being in error is a very small matter when compared with the blessings of real knowledge, and in a world where we are so certain to incur errors in spite of all our caution, a certain lightness of heart seems healthier than this excessive nervousness on their behalf.
+-- {"from": [4, 5, 6], "scheme": "modus ponens with the bridging principle: Clifford's law is passional, so the opposite law may rationally be followed"} --
+(7) [Sometimes right to believe on insufficient evidence]: It is sometimes right, and not wrong, to adopt a believing attitude upon insufficient evidence.
+    -> [Clifford's Evidentialism]

@@ -1,0 +1,32 @@
+/*
+  Reconstruction of §IX (corpus ll.97–99): the personal-relations cases in
+  which precursive faith helps create the fact it believes. The conclusion
+  is the l.103 restatement of the thesis for truths dependent on our
+  personal action — annotated as C-faith-based-on-desire-lawful and labeled
+  [James's Thesis] on the map. The claim node [Faith based on desire is
+  lawful] is coined here at first occurrence (now on the map as its own
+  claim node); its annotation_ids block is attached here.
+  Premise (1) is the map claim [Faith helps create its fact] verbatim (the
+  map's <+ edge; the l.99 summary sentence itself concludes an induction
+  over the liking, promotion and co-operation cases of ll.97–98 — a
+  candidate finer split, not taken at coarse scale). Unexpressed premises
+  (2), (3) marked implicit. Least sure: (3), the normative step from the 'insane logic'
+  verdict to lawfulness (condemning such faith would be insane logic, so
+  it is not unlawful; and since the fact cannot come at all without it,
+  the faith is possibly indispensable).
+*/
+
+<Self-verifying personal faith> {implicit_premises: [2, 3]}
+
+(1) [Faith helps create its fact]: There are cases where a fact cannot come at all unless a preliminary faith exists in its coming.
+(2) Where a fact cannot come at all unless a preliminary faith exists in its coming, that fact is a truth dependent on our personal action, and the preliminary faith — desire-based, running ahead of the scientific evidence — is a condition of that truth's existence. // scope bridge from the l.97–99 cases to the l.103 class of truths dependent on our personal action
+(3) Where faith in a fact can help create the fact, it would be an insane logic which should say that faith running ahead of scientific evidence is the 'lowest kind of immorality' into which a thinking being can fall. // l.99 verdict: condemning such faith is insane logic, so it is not unlawful; and since the fact cannot come at all without it, the faith is possibly indispensable
+-- {"from": [1, 2, 3], "scheme": "modus ponens with the scope bridge and the normative verdict: the cases are personal-action truths whose faith is their condition, and its condemnation would be insane logic"} --
+(4) [Faith based on desire is lawful]: In truths dependent on our personal action, faith based on desire is certainly a lawful and possibly an indispensable thing.
+{
+  annotation_ids:
+    work/annotations/james_will-to-believe.yml:
+      - "C-faith-based-on-desire-lawful"
+}
+  +> [James's Thesis] // instance-class support: the conclusion is the §IX verdict (l.103) for the restricted class of truths dependent on our personal action, not the thesis's unrestricted statement; annotated: A-selfverifying-faith supports C-faith-based-on-desire-lawful
+  -> [Clifford's Evidentialism] // where faith helps create its fact, the sufficient-evidence rule condemns as the 'lowest kind of immorality' the very faith that is here lawful and possibly indispensable; the l.99 'insane logic' verdict (premise (3)) answers the rule

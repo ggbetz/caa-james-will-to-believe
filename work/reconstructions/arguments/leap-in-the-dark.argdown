@@ -1,0 +1,30 @@
+/*
+  Reconstruction of §X (corpus l.117): Fitz James Stephen's closing
+  quotation. In the great riddles — what to think of yourself, of the
+  world, of God and the future — every stance, including standing still, is
+  a choice made at our peril, and no one can be shown beyond reasonable
+  doubt to be mistaken; so each must act as he thinks best. Declared
+  relation: +> [Right to believe in abstracto] (each takes his leap at his
+  own peril, acting as he thinks best — a permission symmetric between
+  believing and not believing, which the faith-vetoer's vetoes would
+  refuse; the corpus itself quotes Stephen to close the case for the
+  restated right). Unexpressed
+  premises (4), (5) marked implicit. Least sure: (4), the analogy reading
+  the religious question into the class of important transactions where
+  standing still is itself fatal; and (5), the bridge that turns the
+  symmetric 'act as he thinks best' into a permission that includes the
+  believing attitude (the support of [Right to believe] is a symmetric
+  permission, so the bridge from (5) to that permission is an explicit
+  premise and the conclusion carries its application).
+*/
+
+<Leap in the dark> {implicit_premises: [4, 5]}
+
+(1) The questions with which all must deal — what do you think of yourself, what do you think of the world — are riddles of the Sphinx, and in some way or other we must deal with them as it seems good to us.
+(2) In all important transactions of life we have to take a leap in the dark: if we decide to leave the riddles unanswered, that is a choice; if we waver in our answer, that, too, is a choice; but whatever choice we make, we make it at our peril.
+(3) No one can show beyond reasonable doubt that a man is mistaken, whether he chooses to turn his back altogether on God and the future, or thinks otherwise and acts as he thinks.
+(4) The religious question — God and the future, what we think of the world — is one of these important transactions, and standing still on it is itself a choice made at our peril: as on the mountain pass in the midst of whirling snow and blinding mist, where if we stand still we shall be frozen to death, if we take the wrong road we shall be dashed to pieces, and we do not certainly know whether there is any right one. // the religious question instantiates the class of important transactions
+(5) A permission to choose one's own attitude in an undecidable question — where each must in some way or other deal with the question as it seems good to him, and no one can show him beyond reasonable doubt that he is mistaken — is symmetric between the attitudes: it includes the permission to adopt the believing attitude no less than the permission to withhold belief. // implicit bridge (least-sure): the symmetry reading of 'act as he thinks best' — it licenses unbelief as much as belief, so it supports the right against the veto rather than belief positively
+-- {"from": [1, 2, 3, 4, 5], "scheme": "subsumption plus the symmetric-permission bridge: the religious riddle falls under Stephen's maxim for important transactions, and the resulting permission includes the believing attitude"} --
+(6) [Each must take his own leap]: In the riddles of the Sphinx — the religious question included — each must act as he thinks best: act for the best, hope for the best, and take what comes; we have to take a leap in the dark, each at his own peril, and no one can show him beyond reasonable doubt that he is mistaken; if death ends all, we cannot meet death better. And since this choice of attitude is one each must make where reason cannot decide against him, it is symmetrically his to make: the permission to choose his own attitude includes the adopting of the believing attitude no less than its withholding.
+  +> [Right to believe in abstracto] // each takes his leap at his own peril, acting as he thinks best — the permission is symmetric and excludes the vetoes of the faith-vetoer; the corpus quotes Stephen precisely to close the case for the restated right (l.117); annotated: A-leap-in-the-dark supports C-right-to-believe-restated

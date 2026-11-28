@@ -1,0 +1,26 @@
+/*
+  Reconstruction of §II (corpus l.41): Clifford's own argument for the
+  evidentialism maxim (annotation span A-clifford-duty-to-mankind; the
+  quoted passage runs from "Belief is desecrated" to "spread to the rest
+  of the town"). MJ2: this reconstruction makes the CAA symmetric —
+  Clifford's case is now mapped and reconstructed in its own right, not
+  only attacked. Premises (1) and (2) are the text of the quoted passage;
+  the conclusion is the map claim [Clifford's Evidentialism] verbatim, the
+  maxim that closes Clifford's quoted words, so the map edge <Duty to
+  mankind forbids credulity> +> [Clifford's Evidentialism] grounds by
+  identity. Premise (3) is marked implicit. Least sure: (3), the
+  universalization — the pestilence image suggests a harm-based duty whose
+  violation is here read as wrong in the maxim's unrestricted form
+  ('always, everywhere, and for every one'), a step stronger than the
+  image strictly supports (Clifford states the maxim himself, so the
+  universal form is his; what is reconstructed is the bridge from the
+  duty-violation to that form).
+*/
+
+<Duty to mankind forbids credulity> {implicit_premises: [3]}
+
+(1) Belief is desecrated when given to unproved and unquestioned statements for the solace and private pleasure of the believer: if a belief has been accepted on insufficient evidence — even though the belief be true — the pleasure it gives is a stolen one, and whoso would deserve well of his fellows in this matter will guard the purity of his belief with a very fanaticism of jealous care, lest at any time it should rest on an unworthy object, and catch a stain which can never be wiped away.
+(2) The pleasure is sinful because it is stolen in defiance of our duty to mankind; and that duty is to guard ourselves from such beliefs as from a pestilence which may shortly master our own body and then spread to the rest of the town.
+(3) Whatever is stolen in defiance of our duty to mankind — a duty whose violation is to be guarded against as a pestilence which may shortly master the individual and spread to the rest of the town — is wrong, always, everywhere, and for every one. // implicit bridging principle: the 'wrong always, everywhere, and for every one' form is read off the defiance of a duty owed to mankind as such
+-- {"from": [1, 2, 3], "scheme": "subsumption under the moral principle: belief on insufficient evidence falls under what the duty to mankind forbids"} --
+(4) [Clifford's Evidentialism]: It is wrong always, everywhere, and for every one, to believe anything upon insufficient evidence. // the maxim that closes Clifford's quoted words (l.41); annotated: A-clifford-duty-to-mankind supports C-clifford-evidentialism

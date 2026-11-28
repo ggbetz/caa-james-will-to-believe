@@ -1,0 +1,273 @@
+---
+source: corpus/james_will-to-believe.md
+---
+- kind: section
+  id: S-preface
+  title: Preface
+  summary: "Occasion and aim: the essay is announced as an essay in justification of faith, defending our right to adopt a believing attitude in religious matters even where the logical intellect is not coerced; some technical distinctions are announced."
+  regex: '^ESSAYS IN POPULAR PHILOSOPHY'
+  children:
+    - kind: claim
+      id: C-right-to-believe
+      regex: '(?<span>a defence of our right to adopt a believing attitude in religious matters.*?may not have been coerced)\.'
+      labels: [Right to believe]
+- kind: section
+  id: S-technical-groundwork
+  title: Technical groundwork
+  summary: "Definitions of the technical distinctions: live vs. dead hypothesis (liveness as a relation to the thinker, measured by willingness to act) and the taxonomy of options (living/dead, forced/avoidable, momentous/trivial), with the genuine option defined as forced, living, and momentous."
+  regex: '^# I\.'
+  children:
+    - kind: claim
+      id: C-live-dead-hypothesis
+      regex: 'Let us give the name of hypothesis to anything.*?live or dead\.'
+      labels: [Live vs. dead hypothesis]
+    - kind: claim
+      id: C-liveness-relational
+      regex: 'This shows that deadness and liveness in an hypothesis.*?willingness to act\.'
+      labels: [Liveness is relational]
+    - kind: claim
+      id: C-option-taxonomy
+      regex: 'Next, let us call the decision between two hypotheses an option\..*?forced, living, and momentous kind\.'
+      labels: [Option taxonomy]
+    - kind: section
+      id: S-psychology-objection
+      title: Psychology of belief, first side
+      summary: "The case against voluntary belief: the will seems impotent over factual and logical truths (§II's first side); Pascal's Wager as a would-be volitional route to faith and James's criticism that it works only where the option is already living; the objection then turns moral, with the scientific ethos and Clifford's evidentialism against believing on insufficient evidence."
+      regex: '^## II\.'
+      children:
+        - kind: argument
+          id: A-impotence-of-will
+          regex: 'Does it not seem preposterous on the very face of it.*?put there by any action of our own\.'
+          attacks: [C-opinions-modifiable-at-will]
+          labels: [Impotence of the will over belief]
+          children:
+            - kind: claim
+              id: C-opinions-modifiable-at-will
+              regex: 'Does it not seem preposterous on the very face of it to talk of our opinions being modifiable at will\?'
+              labels: [Opinions modifiable at will]
+        - kind: argument
+          id: A-pascal-wager
+          regex: 'In Pascal''s Thoughts there is a celebrated passage.*?what have you to lose\?'
+          labels: [Pascal's Wager]
+        - kind: argument
+          id: A-pascal-criticism
+          regex: 'You probably feel that when religious faith expresses itself thus.*?No tendency to act on it exists in us to any degree\.'
+          attacks: [A-pascal-wager]
+          labels: [Wager needs a live option]
+        - kind: argument
+          id: A-scientific-ethos
+          regex: 'The talk of believing by our volition seems, then, from one point of view, simply silly\..*?to the heart in its cup\.'
+          attacks: [C-right-to-believe]
+          labels: [Scientific ethos against voluntary belief]
+        - kind: argument
+          id: A-clifford-duty-to-mankind
+          regex: 'Belief is desecrated when given to unproved.*?spread to the rest of the town\.'
+          labels: [Duty to mankind forbids credulity]
+        - kind: claim
+          id: C-clifford-evidentialism
+          regex: 'It is wrong always, everywhere, and for every one, to believe anything upon insufficient evidence\.'
+          attacks: [C-right-to-believe]
+          labels: [Clifford's Evidentialism]
+- kind: section
+  id: S-psychology-refutation
+  title: Psychology of belief, second side
+  summary: "Refutation of pure intellectualism as a descriptive claim: passional factors run before belief and make hypotheses live or dead; even the logicians' rule rests on their own passional wishes; our creeds are products of both insight and passional nature."
+  regex: '^# III\.'
+  children:
+    - kind: argument
+      id: A-pure-intellect-refutation
+      regex: 'Yet if any one should thereupon assume that intellectual insight is what remains after wish and will and sentimental preference have taken wing.*?really do produce our creeds\.'
+      supports: [C-non-intellectual-influence]
+      labels: [Pure intellect does not settle creeds]
+      children:
+        - kind: claim
+          id: C-non-intellectual-influence
+          regex: 'Evidently, then, our non-intellectual nature does influence our convictions\.'
+          labels: [Non-intellectual nature influences convictions]
+- kind: section
+  id: S-thesis
+  title: Statement of the thesis
+  summary: "James's main thesis announced: our passional nature not only lawfully may, but must, decide a genuine option that cannot be decided on intellectual grounds, since not deciding is itself a passional decision."
+  regex: '^# IV\.'
+  children:
+    - kind: claim
+      id: C-james-thesis
+      regex: 'Our passional nature not only lawfully may, but must, decide an option between propositions.*?same risk of losing the truth\.'
+      labels: [James's Thesis]
+- kind: section
+  id: S-two-faiths-in-truth
+  title: Two faiths in truth
+  summary: "Positioning: dogmatic ground is assumed (truth exists and minds can attain it); the empiricist and absolutist ways of believing in truth are distinguished."
+  regex: '^# V\.'
+  children:
+    - kind: claim
+      id: C-dogmatic-ground
+      regex: 'The postulate that there is truth, and that it is the destiny of our minds to attain it, we are deliberately resolving to make, though the sceptic will not make it\. We part company with him, therefore, absolutely, at this point\.'
+      labels: [Dogmatic ground]
+    - kind: claim
+      id: C-empiricist-absolutist-ways
+      regex: 'But the faith that truth exists, and that our minds can find it, may be held in two ways\..*?show very different degrees of dogmatism in their lives\.'
+      labels: [Empiricist vs. absolutist faith in truth]
+    - kind: argument
+      id: A-absolutist-conviction
+      regex: 'If we look at the history of opinions.*?dead hypothesis from the start\.'
+      labels: [Absolutist conviction]
+- kind: section
+  id: S-no-certitude
+  title: No objective certitude
+  summary: "Argument against absolutism: no concrete test of truth has been agreed upon, and conviction of objective evidence is itself one more subjective opinion; the empiricist alternative locates a belief's strength in its outcome."
+  regex: '^# VI\.'
+  children:
+    - kind: argument
+      id: A-reject-objective-certitude
+      regex: 'I sincerely believe that the latter course is the only one we can follow as reflective men\..*?are striking instances in point\.'
+      attacks: [A-absolutist-conviction]
+      labels: [Objective certitude rejected]
+    - kind: argument
+      id: A-no-concrete-test
+      regex: 'No concrete test of what is really true has ever been agreed upon\..*?one more subjective opinion added to the lot\.'
+      supports: [A-reject-objective-certitude]
+      labels: [No concrete test of truth]
+    - kind: argument
+      id: A-empiricist-theory-of-knowledge
+      regex: 'But please observe, now, that when as empiricists we give up the doctrine of objective certitude, we do not thereby give up the quest or hope of truth itself\..*?that is what he means by its being true\.'
+      supports: [C-passional-origin-ok]
+      labels: [Empiricist theory of knowledge]
+      children:
+        - kind: claim
+          id: C-passional-origin-ok
+          regex: 'Not where it comes from but what it leads to is to decide\..*?that is what he means by its being true\.'
+          labels: [Passional origin does not disqualify belief]
+- kind: section
+  id: S-two-laws-of-belief
+  title: Two laws of belief
+  summary: "The commandments to believe truth and to shun error are materially different and separable; choosing the fear of dupery over the risk of error is itself a passional choice."
+  regex: '^# VII\.'
+  children:
+    - kind: argument
+      id: A-two-separable-laws
+      regex: 'There are two ways of looking at our duty in the matter of opinion,---ways entirely different.*?we may escape B by not believing anything at all, not even A\.'
+      supports: [A-clifford-error-avoidance-passional]
+      labels: [Two separable laws of belief]
+    - kind: argument
+      id: A-clifford-error-avoidance-passional
+      regex: 'Believe truth! Shun error!---these, we see, are two materially different laws; and by choosing between them we may end by coloring differently our whole intellectual life\..*?thoroughly fantastic sound\.'
+      attacks: [C-clifford-evidentialism]
+      labels: [Clifford's error-avoidance is passional]
+- kind: section
+  id: S-scope-restriction
+  title: Scope restriction
+  summary: "Concession: for non-forced, trivial, scientific options sceptical balance is the wise attitude; the question is whether there are forced options in speculative matters."
+  regex: '^# VIII\.'
+  children:
+    - kind: claim
+      id: C-thesis-restated
+      regex: 'I have said, and now repeat it, that not only as a matter of fact do we find our passional nature influencing us in our opinions, but that there are some options between opinions in which this influence must be regarded both as an inevitable and as a lawful determinant of our choice\.'
+      labels: [James's Thesis]
+    - kind: argument
+      id: A-sceptical-balance
+      regex: 'Well, of course, I agree as far as the facts will allow\..*?keep weighing reasons pro et contra with an indifferent hand\.'
+      labels: [Sceptical balance for non-forced options]
+    - kind: claim
+      id: C-judging-vs-discovery
+      regex: 'I speak, of course, here of the purely judging mind\..*?warranted incapable, the positive fool\.'
+      labels: [Judging mind vs. discovery]
+    - kind: claim
+      id: C-forced-speculative-options
+      regex: 'The question next arises: Are there not somewhere forced options in our speculative questions, and can we \(as men who may be interested at least as much in positively gaining truth as in merely escaping dupery\) always wait with impunity till the coercive evidence shall have arrived\?'
+      labels: [Forced speculative options?]
+    - kind: claim
+      id: C-forced-options-probable
+      regex: 'It seems a priori improbable that the truth should be so nicely adjusted to our needs and powers as that\.'
+      labels: [Forced speculative options probable]
+    - kind: argument
+      id: A-boarding-house-evenness
+      regex: 'In the great boarding-house of nature, the cakes and the butter and the syrup seldom come out so even and leave the plates so clean\..*?scientific suspicion if they did\.'
+      supports: [C-forced-options-probable]
+      labels: [Evenness of evidence improbable]
+- kind: section
+  id: S-moral-selfverifying
+  title: Moral questions and self-verifying faith
+  summary: "Two supporting arguments: moral questions cannot wait for sensible proof, and precursive faith can help create the fact it believes in personal relations and social cooperation."
+  regex: '^# IX\.'
+  children:
+    - kind: argument
+      id: A-moral-questions-heart-decides
+      regex: 'Moral questions immediately present themselves as questions whose solution cannot wait for sensible proof\..*?Omniscience only knows\.'
+      supports: [C-james-thesis]
+      labels: [Moral questions decided by heart]
+    - kind: argument
+      id: A-selfverifying-faith
+      regex: 'Turn now from these wide questions of good.*?pretend to regulate our lives!'
+      attacks: [C-clifford-evidentialism]
+      supports: [C-faith-based-on-desire-lawful]
+      labels: [Self-verifying personal faith]
+      children:
+        - kind: claim
+          id: C-fact-needs-precursive-faith
+          regex: 'There are, then, cases where a fact cannot come at all unless a preliminary faith exists in its coming\.'
+          labels: [Faith helps create its fact]
+- kind: section
+  id: S-religious-hypothesis
+  title: The religious hypothesis as genuine option
+  summary: "Main positive application: the religious hypothesis is a genuine, intellectually undecidable option, so the passional nature must decide; reply to the objection that the thesis licenses believing any absurdity; closing leap-in-the-dark passage."
+  regex: '^# X\.'
+  children:
+    - kind: claim
+      id: C-faith-based-on-desire-lawful
+      regex: 'In truths dependent on our personal action, then, faith based on desire is certainly a lawful and possibly an indispensable thing\.'
+      labels: [Faith based on desire is lawful]
+    - kind: claim
+      id: C-childish-cases-objection
+      regex: 'But now, it will be said, these are all childish human cases, and have nothing to do with great cosmical matters, like the question of religious faith\.'
+      labels: [Childish cases objection]
+    - kind: claim
+      id: C-religious-hypothesis-two-branches
+      regex: 'Science says things are;.*?believe her first affirmation to be true\.'
+      labels: [Two-branch religious hypothesis]
+    - kind: argument
+      id: A-scepticism-option-of-risk
+      regex: 'Now, let us consider what the logical elements of this situation are in case the religious hypothesis in both its branches be really true\..*?might be prophetic and right\.'
+      attacks: [C-clifford-evidentialism, C-childish-cases-objection]
+      labels: [Scepticism is option of risk]
+    - kind: argument
+      id: A-universe-thou
+      regex: 'Now, to most of us religion comes in a still further way that makes a veto on our active faith even more illogical\..*?might materially be\.'
+      attacks: [C-clifford-evidentialism]
+      labels: [Universe is a Thou]
+    - kind: claim
+      id: C-right-to-believe-restated
+      regex: 'But sad experience makes me fear that some of you may still shrink from radically saying with me, in abstracto, that we have the right to believe at our own risk any hypothesis that is live enough to tempt our will\.'
+      labels: [Right to believe in abstracto]
+    - kind: argument
+      id: A-misapprehension-reply
+      regex: 'I suspect, however, that if this is so.*?this is misapprehension\.'
+      supports: [C-right-to-believe-restated]
+      labels: [Misapprehension reply]
+    - kind: claim
+      id: C-in-concreto-scope
+      regex: 'In concreto, the freedom to believe can only cover living options which the intellect of the individual cannot by itself resolve; and living options never seem absurdities to him who has them to consider\.'
+      supports: [A-misapprehension-reply]
+      labels: [Freedom covers only living options]
+    - kind: argument
+      id: A-waiting-fantasticality
+      regex: 'When I look at the religious question as it really puts itself to concrete men.*?in speculative as well as in practical things\.'
+      attacks: [C-clifford-evidentialism]
+      supports: [C-right-to-believe-restated]
+      labels: [Waiting for evidence is fantastical]
+    - kind: argument
+      id: A-leap-in-the-dark
+      regex: 'I began by a reference to Fitz James Stephen.*?cannot meet death better\.'
+      supports: [C-right-to-believe-restated]
+      labels: [Leap in the dark]
+- kind: section
+  id: S-footnotes
+  title: Footnotes
+  summary: "Clarificatory apparatus: footnotes 1, 2, 3 and 5 are bibliographical and left unmarked; footnote 4 is substantive, arguing that forbidding belief in religion also forbids religious action."
+  regex: '^\[\]\{#ch01fn1\}'
+  children:
+    - kind: argument
+      id: A-belief-measured-by-action
+      regex: 'Since belief is measured by action.*?purely naturalistic scheme of belief\.'
+      supports: [A-waiting-fantasticality]
+      labels: [Belief is measured by action]

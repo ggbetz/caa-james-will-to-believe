@@ -1,0 +1,59 @@
+/*
+  Reconstruction of §IV (corpus l.55): leaving open is a passional
+  decision. Map: <Leaving open is a passional decision> <+ [James's
+  Thesis]. Conclusion is the map claim verbatim (identity grounds the
+  support edge). Unexpressed premises (5), (6) marked implicit.
+  Least sure: (6), the bridging 'must implies may' principle.
+  Formalization: (2), (3) read "just like deciding yes or no" as covering
+  every possible attitude toward such an option (yes/no/open are the
+  attitudes toward an option between propositions); (1)'s 'influence' is
+  read as the willing nature settling the attitude's formation.
+*/
+
+<Leaving open is a passional decision> {implicit_premises: [5, 6]}
+
+(1) [Non-intellectual nature influences convictions]: Our non-intellectual nature does influence our convictions: passional tendencies may run before belief, and only passional tendencies that come after it are too late for the fair.
+{
+  formula: "(forall ((a Attitude)) (=> (Passional a) (DecidedByNonIntellectualNature a)))"
+  declarations:
+    "(declare-sort Attitude)": "possible attitudes of a subject toward an option between propositions: deciding yes, deciding no, leaving the question open"
+    "(declare-fun Passional (Attitude) Bool)": "attitude a is a passional decision (made by our willing, non-intellectual nature)"
+    "(declare-fun DecidedByNonIntellectualNature (Attitude) Bool)": "attitude a's formation is settled by our non-intellectual (passional) nature; the 'influence' read as the willing nature making the hypothesis dead or alive"
+}
+(2) When a genuine option between propositions cannot by its nature be decided on intellectual grounds, to say "Do not decide, but leave the question open" is itself a passional decision, just like deciding yes or no.
+{
+  formula: "(forall ((o Option)) (=> (and (Genuine o) (UndecidableIntellectually o)) (forall ((a Attitude)) (=> (About a o) (Passional a)))))"
+  declarations:
+    "(declare-sort Option)": "options between propositions"
+    "(declare-fun Genuine (Option) Bool)": "o is a genuine option (forced, living, momentous)"
+    "(declare-fun UndecidableIntellectually (Option) Bool)": "o cannot by its nature be decided on intellectual grounds"
+    "(declare-fun About (Attitude Option) Bool)": "attitude a is a possible attitude toward option o"
+}
+(3) This passional decision of leaving the question open is attended with the same risk of losing the truth as deciding yes or no.
+{
+  formula: "(forall ((o Option)) (=> (and (Genuine o) (UndecidableIntellectually o)) (forall ((a Attitude)) (=> (About a o) (RiskedLoss a)))))"
+  declarations:
+    "(declare-fun RiskedLoss (Attitude) Bool)": "adopting attitude a is attended with the risk of losing the truth"
+}
+-- {"from": [2, 3], "scheme": "composition / subsumption under the class of passional decisions"} --
+(4) Leaving a genuinely undecidable option open is not an escape from passional decision: every possible attitude toward such an option, suspension included, is itself a passional decision attended with the risk of losing the truth.
+{
+  formula: "(forall ((o Option)) (=> (and (Genuine o) (UndecidableIntellectually o)) (forall ((a Attitude)) (=> (About a o) (and (Passional a) (RiskedLoss a))))))"
+}
+(5) If every possible attitude toward a genuine option that cannot be decided on intellectual grounds, including leaving it open, is itself a passional decision attended with the risk of losing the truth, then our passional nature must decide that option. // presupposed by the dilemma: there is no non-passional exit
+{
+  formula: "(forall ((o Option)) (=> (forall ((a Attitude)) (=> (About a o) (and (Passional a) (RiskedLoss a)))) (and (exists ((a Attitude)) (About a o)) (MustDecide o))))"
+  declarations:
+    "(declare-fun MustDecide (Option) Bool)": "our passional nature must decide o: the decision will be made by our passional nature and cannot be avoided"
+}
+(6) Whatever our passional nature must decide, it lawfully may decide. // bridging 'must' to 'lawfully may'
+{
+  formula: "(forall ((o Option)) (=> (MustDecide o) (forall ((a Attitude)) (=> (About a o) (Permitted a)))))"
+  declarations:
+    "(declare-fun Permitted (Attitude) Bool)": "it is lawful for our passional nature to settle the option by adopting attitude a"
+}
+-- {"from": [1, 4, 5, 6], "scheme": "dilemma with bridging principle"} --
+(7) [James's Thesis]: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds.
+{
+  formula: "(forall ((o Option)) (=> (and (Genuine o) (UndecidableIntellectually o)) (and (exists ((a Attitude)) (and (About a o) (DecidedByNonIntellectualNature a))) (forall ((a Attitude)) (=> (About a o) (Permitted a))))))"
+}

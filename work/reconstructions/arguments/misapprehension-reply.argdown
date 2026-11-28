@@ -1,0 +1,30 @@
+/*
+  Reconstruction of §X (corpus l.115): reply to those who still shrink from
+  granting the right to believe in abstracto. Premise (3) is the map claim
+  [Freedom covers only living options] verbatim (the map's <+ edge;
+  annotated: C-in-concreto-scope supports A-misapprehension-reply). The
+  conclusion diagnoses the shrinking as misapprehension: the feared
+  patent-superstition cases fall outside the freedom's in-concreto scope,
+  so they do not touch the right. Declared relation: +> [Right to believe
+  in abstracto] — support by removal of the superstition objection
+  (annotated: A-misapprehension-reply supports C-right-to-believe-restated,
+  the l.115 restatement; the entailment holds in the argument's dialectical
+  frame — the reply is addressed to those who shrink from "radically saying
+  with me, in abstracto", and once the only cited counterexample is shown
+  to fall outside the right's in-concreto scope, the abstracto restatement
+  is what stands; the support is defeasible, holding in the absence of
+  other objections). Least sure: (2), the diagnosis of the shrinkers' motive
+  ("I suspect, however, that if this is so..."), which James himself
+  hedges.
+*/
+
+<Misapprehension reply>
+
+(1) Some still shrink from radically saying, in abstracto, that we have the right to believe at our own risk any hypothesis that is live enough to tempt our will.
+(2) In so shrinking they have got away from the abstract logical point of view altogether and are thinking (perhaps without realizing it) of some particular religious hypothesis which for them is dead: the freedom to 'believe what we will' they apply to the case of some patent superstition, and the faith they think of is the schoolboy's faith that believes something one 'knows ain't true'.
+(3) [Freedom covers only living options]: In concreto, the freedom to believe can only cover living options which the intellect of the individual cannot by itself resolve; and living options never seem absurdities to him who has them to consider.
+-- {"from": [2, 3], "scheme": "subsumption: the feared cases (patent superstition, believing what one knows ain't true) are outside the freedom's in-concreto scope"} --
+(4) The cases the shrinkers fear — a patent superstition, believing what one 'knows ain't true' — are not living options which the intellect of the individual cannot by itself resolve: such things seem absurdities to him who considers them, and so fall outside the in-concreto scope of the freedom to believe.
+-- {"from": [1, 2, 4], "scheme": "rebuttal: the objection applies the freedom to cases it does not cover"} --
+(5) [Misapprehension of the freedom]: The shrinking rests on a misapprehension: the right to believe at one's own risk any hypothesis that is live enough to tempt our will licenses nothing beyond living options which the intellect of the individual cannot by itself resolve — options that never seem absurdities to him who has them to consider — so the patent-superstition case does not touch the right.
+  +> [Right to believe in abstracto] // the objection to granting the right in abstracto removed, the right stands as restated (l.115); annotated: A-misapprehension-reply supports C-right-to-believe-restated

@@ -1,0 +1,20 @@
+/*
+  Reconstruction of §VI (corpus l.73): empiricist theory of knowledge
+  (annotation A-empiricist-theory-of-knowledge). Map: <Empiricist theory
+  of knowledge> +> [James's Thesis]. This edge is NOT grounded here: the
+  theory does not entail the thesis (see report). The conclusion is the
+  genuinely entailed claim [Passional origin does not disqualify
+  belief]; no relation to [James's Thesis] is declared. Unexpressed
+  Unexpressed premise (4) marked implicit. Least sure: (4), the bridging
+  principle that no privilege attaches to purely intellectual origins.
+*/
+
+<Empiricist theory of knowledge> {implicit_premises: [4]}
+
+(1) When as empiricists we give up the doctrine of objective certitude, we do not thereby give up the quest or hope of truth itself: we still pin our faith on its existence, and still believe that we gain an ever better position towards it by systematically continuing to roll up experiences and think.
+(2) Our great difference from the scholastic lies in the way we face: the strength of his system lies in the principles, the origin, the terminus a quo of his thought; for us the strength is in the outcome, the upshot, the terminus ad quem.
+(3) It matters not to an empiricist from what quarter an hypothesis may come to him: he may have acquired it by fair means or by foul; passion may have whispered or accident suggested it; but if the total drift of thinking continues to confirm it, that is what he means by its being true.
+(4) The empiricist's strength lying in the outcome rather than the origin means that no privilege attaches to the origin of an hypothesis from purely intellectual sources: an hypothesis arrived at with the help of our passional nature stands on exactly the same footing, as regards its claims to belief, as one arrived at by any other route. // least-sure bridging principle, made explicit from (2)
+(5) The total drift of thinking continuing to confirm an hypothesis is what the empiricist means by its being true, and the quest of truth is precisely the systematic continuation of this roll-up of experiences and thought.
+-- {"from": [1, 2, 3, 4, 5], "scheme": "subsumption: passional origin as one quarter of hypothesis-formation under the empiricist outcome standard"} --
+(6) [Passional origin does not disqualify belief]: Not where an hypothesis comes from but what it leads to is to decide; a belief arrived at with the help of our passional nature is, provided the total drift of thinking continues to confirm it, as legitimately held as any other, so the passional and non-intellectual factors of belief are compatible with, and constitutive of, the quest of truth.

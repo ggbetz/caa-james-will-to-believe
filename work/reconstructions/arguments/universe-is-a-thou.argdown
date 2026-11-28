@@ -1,0 +1,31 @@
+/*
+  Reconstruction of §X (corpus l.113): where the universe is a Thou, the
+  agnostic veto on willing advances is irrational. Premise (1) is the map
+  claim [Two-branch religious hypothesis] verbatim (the map's <+ edge, the
+  personal-form branch read into it by (2)). Declared relation: ->
+  [Clifford's Evidentialism] (Clifford's rule is an absolute veto on
+  willing advances; where the universe is a Thou it would cut us off
+  forever from the personal truths it forbids us to seek — 'even more
+  illogical' there). The map's open comment hypothesises support of the
+  right-to-believe line (the irrationality of the agnostic rule); the
+  conclusion is about the rule's irrationality, not the right itself, and
+  the hypothesis may yet be false in its personal-form part — the relation
+  is NOT declared here; the support runs argument-mediated via <Right to
+  believe on live options>. Least sure: (3), the feeling that evidence
+  might be forever withheld unless we meet the hypothesis half-way
+  (James reports it as a feeling, "forced on us we know not whence").
+*/
+
+<Universe is a Thou>
+
+(1) [Two-branch religious hypothesis]: Religion says essentially two things: that the best things are the more eternal things, the things in the universe that throw the last stone ('Perfection is eternal'), an affirmation which cannot yet be verified scientifically at all, and that we are better off even now if we believe this first affirmation to be true.
+(2) The more perfect and more eternal aspect of the universe is represented in our religions as having personal form: the universe is no longer a mere It to us, but a Thou, if we are religious, and any relation that may be possible from person to person might be possible here.
+(3) The appeal of religion to us is made to our own active good-will, as if evidence might be forever withheld from us unless we met the hypothesis half-way: one who should shut himself up in snarling logicality and try to make the gods extort his recognition willy-nilly, or not get it at all, might cut himself off forever from his only opportunity of making the gods' acquaintance.
+-- {"from": [1, 2, 3], "scheme": "subsumption: the personal-form branch of the hypothesis plus the half-way condition yields the possibility of forever-cut-off"} --
+(4) If the religious hypothesis is true in its personal-form part, then a veto on our active faith might cut us off forever from certain truths if those truths are really there: evidence may be forever withheld unless we meet the hypothesis half-way, and pure intellectualism, with its veto on our making willing advances, would be an absurdity.
+-- {"from": [4], "scheme": "instantiation of the rule's profile: the veto would absolutely prevent us from acknowledging the personal-form truths if they were really there"} --
+(5) The veto on our active faith in the religious hypothesis is a rule of thinking that would absolutely prevent us from acknowledging certain kinds of truth if those kinds of truth were really there: were the hypothesis true in its personal-form part, it would bar in advance the very willing advances by which alone such truths might come.
+(6) A rule of thinking that would absolutely prevent us from acknowledging certain kinds of truth if those kinds of truth were really there is an irrational rule.
+-- {"from": [5, 6], "scheme": "modus ponens with the irrationality principle"} --
+(7) [Agnostic veto is irrational]: The veto on our active faith — the rule of thinking that would absolutely prevent us from acknowledging certain kinds of truth if those kinds of truth were really there — is an irrational rule; if the religious hypothesis is true in its personal-form part, pure intellectualism's veto on our making willing advances is an absurdity, and the veto is even more illogical where the universe is a Thou.
+  -> [Clifford's Evidentialism] // Clifford's sufficient-evidence rule is such an absolute veto on willing advances: where the universe is a Thou it would cut us off forever from the personal truths it forbids us to seek; annotated: A-universe-thou attacks C-clifford-evidentialism

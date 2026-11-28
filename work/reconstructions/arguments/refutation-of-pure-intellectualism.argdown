@@ -1,0 +1,21 @@
+/*
+  Reconstruction of §III (corpus ll.45–51): refutation of the objectors'
+  pure intellectualism. Map: <Pure intellect does not settle creeds>
+  (annotation_ids A-pure-intellect-refutation) -> [Pure intellect
+  settles opinions], +> [Non-intellectual nature influences
+  convictions]. Unexpressed premise (4) marked implicit.
+  Least sure: (3)'s extension to the logicians themselves (l.49).
+*/
+
+<Pure intellect does not settle creeds> {implicit_premises: [4]}
+
+(1) For the most part, it is our willing nature---all such factors of belief as fear and hope, prejudice and passion, imitation and partisanship, the circumpressure of our caste and set (what Balfour calls 'authority')---that has made our hypotheses dead or alive for us.
+(2) We hold most of our beliefs for no reasons worthy of the name: not inner insight, but the prestige of the opinions is what makes the spark shoot from them and light up our sleeping magazines of faith.
+(3) Even the rule that we should rule out our willing nature is based on nothing but the logicians' own natural wish to exclude all elements for which they, in their professional quality of logicians, can find no use.
+(4) Fear and hope, prejudice and passion, imitation and partisanship, the circumpressure of caste and set, the prestige of opinions, and the natural wish to find no use for a hypothesis are all factors of our non-intellectual, passional nature. // presupposed by James's contrast between "willing nature" and "pure intellect"
+-- {"from": [1, 2, 3, 4], "scheme": "enumerative induction over James's survey of belief phenomena (ll.47, 49)"} --
+(5) Passional factors of our non-intellectual nature run before belief and shape which of our convictions arise.
+(6) There are passional tendencies and volitions which run before belief, and others which come after it, and the latter are too late for the fair; they are not too late when the previous passional work has been already in their own direction.
+-- {"from": [5, 6], "scheme": "explicitation into James's summary formulation (l.51)"} --
+(7) [Non-intellectual nature influences convictions]: Our non-intellectual nature does influence our convictions: passional tendencies may run before belief, and only passional tendencies that come after it are too late for the fair.
+    -> [Pure intellect settles opinions]

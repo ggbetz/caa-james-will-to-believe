@@ -1,0 +1,35 @@
+/*
+  Reconstruction of §V (corpus ll.61–63): the diagnosis of absolutist
+  conviction (annotation span A-absolutist-conviction). The conclusion is
+  the map claim [Absolutism is our instinctive default] verbatim (map edge
+  +> [Absolutism is our instinctive default] grounds by identity). Premise
+  (1) coins the claim node [We know when we know] — the absolutist
+  way-of-knowing conviction, l.63 ("Of some things we feel that we are
+  certain: we know, and we know that we do know") restating the l.59
+  absolutist way ("we not only can attain to knowing truth, but can know
+  when we have attained to knowing it"). It is a premise, not an
+  intermediate conclusion, so that the map attack edge <Objective certitude
+  rejected> -> <Absolutist conviction> (annotated: A-reject-objective-
+  certitude attacks A-absolutist-conviction) is grounded by the declared
+  contrary relation in objective-certitude-rejected.argdown: the final
+  conclusion's "objective evidence and certitude are ... nowhere found on
+  this moonlit and dream-visited planet" is not both true with the
+  way-of-knowing conviction. The sentence lies inside the annotated span
+  A-absolutist-conviction and has no dedicated claim annotation item; no
+  annotation_ids are attached here (annotator change request, see report).
+  Least sure: (1) — reading the l.63 self-description of the frame of mind
+  we fall into "when we uncritically abandon ourselves" as the statement of
+  the conviction's content (the endorsement reading of "we know that we do
+  know"); the descriptive "we feel that we are certain" is compatible with
+  §VI's prescription, only the endorsement is what §VI rejects.
+*/
+
+<Absolutist conviction>
+
+(1) [We know when we know]: Of some things we feel that we are certain: we know, and we know that we do know — we not only can attain to knowing truth, but can know when we have attained to knowing it; there is something that gives a click inside of us, a bell that strikes twelve, when the hands of our mental clock have swept the dial and meet over the meridian hour. // l.63, the state of mind of those who uncritically abandon themselves: the absolutist way of believing in truth (l.59)
+(2) If we look at the history of opinions, we see that the empiricist tendency has largely prevailed in science, while in philosophy the absolutist tendency has had everything its own way: the characteristic sort of happiness which philosophies yield has mainly consisted in the conviction felt by each successive school or system that by it bottom-certitude has been attained ('Other philosophies are collections of opinions, mostly false; my philosophy gives standing-ground forever'), and scholastic orthodoxy has beautifully elaborated this absolutist conviction in the doctrine of 'objective evidence'.
+-- {"from": [1, 2], "scheme": "identification: the conviction whose pervasiveness the history records — each school's bottom-certitude conviction, scholastically elaborated as 'objective evidence' — is precisely the absolutist way-of-knowing conviction (l.63: 'has beautifully elaborated this absolutist conviction')"} --
+(3) The conviction that pervades philosophy is the absolutist way-of-knowing conviction: we not only can attain to knowing truth, but can know when we have attained to knowing it — bottom-certitude attained and known to be attained.
+(4) Even the greatest empiricists are only empiricists on reflection: when left to their instincts, they dogmatize like infallible popes — the Cliffords believe so completely in an anti-christian order of the universe that there is no living option for them: Christianity is a dead hypothesis from the start.
+-- {"from": [3, 4], "scheme": "conjunction: pervasiveness in philosophy (3) plus the instinctive, unreflective hold even on empiricists (4) — absolutist conviction is our instinctive default"} --
+(5) [Absolutism is our instinctive default]: The absolutist tendency has had everything its own way in philosophy, each school's happiness consisting in the conviction that by it bottom-certitude has been attained (elaborated in scholastic 'objective evidence'); even the greatest empiricists are only empiricists on reflection and, left to their instincts, dogmatize like infallible popes.

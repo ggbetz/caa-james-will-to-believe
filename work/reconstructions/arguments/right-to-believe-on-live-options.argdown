@@ -1,0 +1,94 @@
+/*
+  Reconstruction of §X (corpus l.111, l.115): the application of the thesis
+  to the religious case. Concludes the map claim [Right to believe] verbatim
+  from [James's Thesis] (verbatim premise) plus the existence condition
+  [Undecidable forced options exist] (§VIII l.91) and the §X instance finding.
+  The thesis's 'genuine option' condition already carries the §VIII scope
+  restriction (no licence for trivial, avoidable options), so no separate
+  scope premise is needed. Unexpressed premise (7) marked implicit — the
+  deontic bridge from 'lawfully may' to 'right'. Least sure: (4), the
+  membership step that reads the religious question into the class of (2)
+  (a division of labour between the class description and the instance),
+  and (7), the deontic bridge.
+  Formalization: (2) spells the class description out as a universal over
+  its members (the 'somewhere there are' is kept as the existential);
+  (4) reads 'one of these options' as membership in (2)'s class and adds
+  that adopting the believing attitude is an attitude toward the
+  religious question (an option between propositions); (5) states that
+  about-attitude conjunct in its English wording too ("as it puts itself
+  to concrete men ... the adopting of the believing attitude is one of
+  the possible attitudes toward this option"), matching its formula; 'intellect not coerced' is identified with the evidence not
+  compelling belief.
+  [Clifford's Evidentialism] is left unformalized: the deontic conflict
+  (right vs. wrong over the same act) needs a deontic vocabulary beyond
+  this pass; candidate follow-up. Assessed as genuinely optional under
+  `formalize: selected`
+  — the spec requires fine-scale formalization for *select* key
+  arguments, and the validator treats relations with an unformalized
+  side as `relation-unchecked` (info, no fix). Formalizing would need
+  deontic-semantics bridging not contained in either node's wording
+  (RightAdopt/Permitted vs. Wrong incompatibility, 'intellect not
+  coerced' = insufficient evidence) — a modelling decision for its own
+  pass. [Clifford's Evidentialism] is also attacked by four further
+  claims in the map (RFC 0004's parallel deontic-conflict attacks);
+  formalizing only this edge would give asymmetric partial coverage.
+*/
+
+<Right to believe on live options> {implicit_premises: [7]}
+
+(1) [James's Thesis]: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds.
+{
+  formula: "(forall ((o Option)) (=> (and (Genuine o) (UndecidableIntellectually o)) (and (exists ((a Attitude)) (and (About a o) (DecidedByNonIntellectualNature a))) (forall ((a Attitude)) (=> (About a o) (Permitted a))))))"
+  declarations:
+    "(declare-sort Option)": "options between propositions"
+    "(declare-sort Attitude)": "possible attitudes of a subject toward an option between propositions"
+    "(declare-fun Genuine (Option) Bool)": "o is a genuine option (forced, living, momentous)"
+    "(declare-fun UndecidableIntellectually (Option) Bool)": "o cannot by its nature be decided on intellectual grounds"
+    "(declare-fun About (Attitude Option) Bool)": "attitude a is a possible attitude toward option o"
+    "(declare-fun DecidedByNonIntellectualNature (Attitude) Bool)": "attitude a's formation is settled by our non-intellectual (passional) nature"
+    "(declare-fun Permitted (Attitude) Bool)": "it is lawful for our passional nature to settle the option by adopting attitude a"
+}
+(2) [Undecidable forced options exist]: Somewhere there are forced options in our speculative questions that cannot be decided on intellectual grounds and that we cannot always wait with impunity to leave open till the coercive evidence shall have arrived — the existence condition of the thesis.
+{
+  formula: "(and (exists ((o Option)) (ForcedUndecidableUnwaitable o)) (forall ((o Option)) (=> (ForcedUndecidableUnwaitable o) (and (Forced o) (UndecidableIntellectually o) (not (WaitingAlwaysWithImpunity o))))))"
+  declarations:
+    "(declare-fun ForcedUndecidableUnwaitable (Option) Bool)": "o is one of the forced options in our speculative questions that cannot be decided on intellectual grounds and that we cannot always wait with impunity to leave open till the coercive evidence shall have arrived"
+    "(declare-fun Forced (Option) Bool)": "o is a forced option"
+    "(declare-fun WaitingAlwaysWithImpunity (Option) Bool)": "we can always wait with impunity to leave o open till the coercive evidence shall have arrived"
+}
+(3) [Option taxonomy]: Options may be living or dead, forced or avoidable, momentous or trivial; an option is a genuine option when it is of the forced, living, and momentous kind.
+{
+  formula: "(forall ((o Option)) (= (Genuine o) (and (Forced o) (Living o) (Momentous o))))"
+  declarations:
+    "(declare-fun Living (Option) Bool)": "o is a living option (both hypotheses are live for us)"
+    "(declare-fun Momentous (Option) Bool)": "o is a momentous option"
+}
+(4) The religious question, as it puts itself to concrete men, is one of these options: it offers itself as a momentous and living option, and scepticism is not an escape from it but the taking of a particular kind of risk. // §X l.111: momentous (a vital good is gained by believing and lost by not believing), forced (waiting loses the good as surely as disbelief)
+{
+  formula: "(and (ForcedUndecidableUnwaitable religiousQuestion) (Living religiousQuestion) (Momentous religiousQuestion) (About believingAttitude religiousQuestion))"
+  declarations:
+    "(declare-const religiousQuestion Option)": "the religious question as it puts itself to concrete men"
+    "(declare-const believingAttitude Attitude)": "adopting the believing attitude toward the religious hypothesis"
+}
+-- {"from": [2, 3, 4], "scheme": "existential instantiation / subsumption: the instance falls under the class whose existence (2) asserts, and is genuine by the taxonomy"} --
+(5) The religious question, as it puts itself to concrete men, is a genuine option between propositions that cannot by its nature be decided on intellectual grounds; and the adopting of the believing attitude is one of the possible attitudes toward this option.
+{
+  formula: "(and (Genuine religiousQuestion) (UndecidableIntellectually religiousQuestion) (About believingAttitude religiousQuestion))"
+}
+-- {"from": [1, 5], "scheme": "universal instantiation / modus ponens"} --
+(6) Our passional nature not only lawfully may, but must, decide the religious question between believing the religious hypothesis and not believing it; in particular, it lawfully may adopt the believing attitude, though our logical intellect is not coerced by the evidence.
+{
+  formula: "(and (UndecidableIntellectually religiousQuestion) (exists ((a Attitude)) (and (About a religiousQuestion) (DecidedByNonIntellectualNature a))) (Permitted believingAttitude))"
+}
+(7) Whatever it is lawful for our passional nature to do in deciding an option between propositions, we have the right to do: where our passional nature lawfully may adopt a believing attitude, we have the right to adopt a believing attitude. // bridging principle: a lawful permission of the passional nature confers a right; 'lawfully may decide' is the licence the whole argument has established
+{
+  formula: "(forall ((a Attitude)) (=> (Permitted a) (RightAdopt a)))"
+  declarations:
+    "(declare-fun RightAdopt (Attitude) Bool)": "we have the right to adopt attitude a"
+}
+-- {"from": [6, 7], "scheme": "modus ponens with the deontic bridge"} --
+(8) [Right to believe]: We have the right to adopt a believing attitude in religious matters even when our logical intellect has not been coerced.
+{
+  formula: "(and (UndecidableIntellectually religiousQuestion) (RightAdopt believingAttitude))"
+}
+  -> [Clifford's Evidentialism] // deontic conflict: a universal prohibition (wrong always, everywhere, for everyone, to believe on insufficient evidence) and a specific permission (a right to adopt the believing attitude where the intellect is not coerced, i.e. where the evidence is insufficient to compel belief) cannot both hold in the overlap of their scopes.

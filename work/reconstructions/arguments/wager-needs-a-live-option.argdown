@@ -1,0 +1,21 @@
+/*
+  Logical reconstruction: <Wager needs a live option>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Coarse-scale, unformalized (M3). (3) and the Mahdi parallel trace to corpus l.33;
+  the Mahdi letter illustrates premise (7) and is not a separate step.
+*/
+
+<Wager needs a live option> {implicit_premises: [3,7]}
+
+(1) [Liveness is relational]: Whether a hypothesis is live or dead is not an intrinsic property of the hypothesis but a relation to the individual thinker, measured by his willingness to act.
+-- {"from": [1], "scheme": "criterion application"} --
+(2) A hypothesis on which no tendency to act exists in a thinker to any degree is not live for that thinker.
+(3) Unless there is some pre-existing tendency to believe in them, no tendency to act on masses and holy water exists in the unbeliever to any degree.
+-- {"from": [2,3], "scheme": "modus ponens"} --
+(4) Unless there is some pre-existing tendency to believe in them, masses and holy water are not live for the unbeliever as a means of salvation.
+(5) The option offered to the will by Pascal's wager is the option of believing through masses and holy water.
+-- {"from": [4,5], "scheme": "substitution"} --
+(6) Unless there is some pre-existing tendency to believe, the option offered to the will by Pascal's wager is not a living option.
+(7) A logic that can do no more than offer an option that is not living leaves the unbeliever unmoved.
+-- {"from": [6,7], "scheme": "conditional composition"} --
+(8) [Pascal Wager Liveness Condition]: Unless there is some pre-existing tendency to believe, the option offered by Pascal's wager is not a living option and its logic leaves the unbeliever unmoved.

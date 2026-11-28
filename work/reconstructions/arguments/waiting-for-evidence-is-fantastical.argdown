@@ -1,0 +1,28 @@
+/*
+  Reconstruction of §X (corpus l.115): the waiting rule is idle
+  fantasticality for empiricists, and since waiting and believing both act
+  at our peril, no one ought to issue vetoes to the other. Declared
+  relations: +> [Right to believe in abstracto] (mutual respect for mental
+  freedom: each may wait or believe at his own risk, no veto on the
+  believing attitude — the permission "each waiting or believing at his own
+  risk" is the right to believe at one's own risk in speculative things);
+  -> [Clifford's Evidentialism] (the sufficient-evidence rule, as a veto
+  commanding us to wait for a bell that for empiricists cannot toll, is the
+  'queerest idol ever manufactured in the philosophic cave'). Unexpressed
+  premises (2), (5) marked implicit. Least sure: (4), the parity claim that
+  waiting is "at our peril as much as if we believed", and (5), the
+  normative bridge from peril-parity to mutual non-vetoing.
+*/
+
+<Waiting for evidence is fantastical> {implicit_premises: [2, 5]}
+
+(1) As the religious question really puts itself to concrete men, the waiting rule commands that we put a stopper on our heart, instincts, and courage, and wait — acting meanwhile more or less as if religion were not true — till doomsday, or till such time as our intellect and senses working together may have raked in evidence enough.
+(2) For us empiricists — who believe that no bell in us tolls to let us know for certain when truth is in our grasp — a command to wait for the bell, the releasing word of a perfect organ of knowledge, is a piece of idle fantasticality: were we scholastic absolutists with an infallible intellect and its objective certitudes, there might be more excuse, but no bell tolls for us. // bridging premise: the waiting rule presupposes the absolutist's certitude organ, which the empiricist denies
+-- {"from": [1, 2], "scheme": "modus ponens: the waiting rule presupposes a certitude organ the empiricist denies"} --
+(3) The command to wait — the 'queerest idol ever manufactured in the philosophic cave' — is idle fantasticality: it prescribes waiting for a sign that, for empiricists, can never be certainly recognized as having come.
+(4) We may indeed wait if we will; but if we do so, we do so at our peril as much as if we believed: in either case we act, taking our life in our hands.
+(5) Where neither waiting nor believing is epistemically privileged — both being acts that take our life in our hands, at our own peril — no one of us ought to issue vetoes to the other; we ought to respect one another's mental freedom. // normative bridge: peril-parity forbids issuing vetoes
+-- {"from": [3, 4, 5], "scheme": "modus ponens with the peril-parity bridge: no privilege for waiting over believing"} --
+(6) [Mental freedom in speculative things]: No one of us ought to issue vetoes to the other, in speculative as well as in practical things: the command to wait being fantasticality and waiting no less perilous an act than believing, we ought delicately and profoundly to respect one another's mental freedom, each waiting or believing at his own risk.
+  +> [Right to believe in abstracto] // the mutual-respect conclusion: no veto on the believing attitude; each acts at his own risk — the permission "each waiting or believing at his own risk" in speculative things is the right restated at l.115; annotated: A-waiting-fantasticality supports C-right-to-believe-restated
+  -> [Clifford's Evidentialism] // the sufficient-evidence rule is exactly such a veto, commanding us to wait for a bell that for empiricists cannot toll; annotated: A-waiting-fantasticality attacks C-clifford-evidentialism

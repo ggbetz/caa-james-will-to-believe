@@ -1,0 +1,35 @@
+/*
+  Reconstruction of §X (corpus l.111): scepticism towards the religious
+  hypothesis is itself the option of a particular kind of risk. Premise (1)
+  is the map claim [Two-branch religious hypothesis] verbatim (the map's <+
+  edge, the vital-good branch). Declared relations: -> [Childish cases
+  objection] (the objection's exclusion of the passional analysis from
+  "great cosmical matters" fails once the religious option itself shows the
+  momentous, forced structure); +> [Undecidable forced options exist]
+  (instance support: (4) supplies momentousness and forcedness — waiting
+  loses the good as surely as positive disbelief — and (7) the
+  undecidability — the anti-believing rule is one passion's law, not a
+  dictate of pure intellect; hypothesised in the map, re-evaluated and
+  affirmed here); -> [Clifford's Evidentialism] (the sufficient-evidence
+  rule unmasked as fear of error laying down its law). Least sure: (5),
+  the parity claim that the sceptic is "actively playing his stake as much
+  as the believer is"; the instance reading of (7) is explicit in the
+  conclusion's wording, so only (5) remains flagged.
+*/
+
+<Scepticism is option of risk>
+
+(1) [Two-branch religious hypothesis]: Religion says essentially two things: that the best things are the more eternal things, the things in the universe that throw the last stone ('Perfection is eternal'), an affirmation which cannot yet be verified scientifically at all, and that we are better off even now if we believe this first affirmation to be true.
+-- {"from": [1], "scheme": "modus ponens on the second branch: if we are better off even now by believing her first affirmation, then believing gains and non-believing loses a vital good"} --
+(2) If the religious hypothesis be really true in both its branches — which we must admit as possible at the outset, if we are to discuss the question at all — then religion offers a momentous option: we are supposed to gain, even now, by our belief, and to lose by our non-belief, a certain vital good.
+(3) So far as that vital good goes, the religious option is a forced option: we cannot escape the issue by remaining sceptical and waiting for more light, for although we do avoid error in that way if religion be untrue, we lose the good, if it be true, just as certainly as if we positively chose to disbelieve.
+-- {"from": [2, 3], "scheme": "subsumption under the option taxonomy: belief gains and non-belief loses a vital good (momentous); waiting loses the good as surely as positive disbelief (forced)"} --
+(4) The religious option is a momentous option, and, so far as the vital good goes, a forced option. // undercuts the objection's exclusion of the 'great cosmical matters' from the passional analysis of the 'childish human cases'
+-- {"from": [4], "scheme": "a stake that loses the good as surely as positive disbelief is a chosen risk, not an escape"} --
+(5) Remaining sceptical and waiting for more light is therefore not an avoidance of the option but the option of a particular kind of risk: the sceptic is actively playing his stake as much as the believer is, backing the field against the religious hypothesis just as the believer is backing the religious hypothesis against the field.
+(6) "Better risk loss of truth than chance of error" is the faith-vetoer's exact position; to preach scepticism to us as a duty until 'sufficient evidence' for religion be found is tantamount to telling us, when in presence of the religious hypothesis, that to yield to our fear of its being error is wiser and better than to yield to our hope that it may be true.
+-- {"from": [5, 6], "scheme": "modus ponens with the passion-analysis of the sceptical duty"} --
+(7) [Sceptical duty is one passion's law]: Preaching scepticism as a duty is not intellect against all passions, but only intellect with one passion laying down its law: the sufficient-evidence rule commands yielding to our fear of error rather than to our hope of truth, and so is not a dictate of pure intellect that could rationally bind those whose hope of truth weighs otherwise — in the great cosmical matter of religious faith just as in the childish human cases. The religious question is thus itself a forced option that cannot be left open with impunity — waiting loses the good, if the hypothesis be true, as surely as positive disbelief — and that pure intellect does not decide: it is an instance of the undecidable forced options, so such options exist. // instantiation: (4) supplies momentousness and forcedness, (3) the impunity point, and the passion-analysis the undecidability — the religious question instantiates the existence condition
+  -> [Childish cases objection] // the objection quarantines the passional analysis out of religious faith ('nothing to do with great cosmical matters'); the conclusion extends the analysis to the religious case itself, so the exclusion fails; annotated: A-scepticism-option-of-risk attacks C-childish-cases-objection
+  -> [Clifford's Evidentialism] // the sufficient-evidence rule, preached as duty, is unmasked as the faith-vetoer's own stake ("better risk loss of truth than chance of error"), one passion's law rather than a rational dictate; annotated: A-scepticism-option-of-risk attacks C-clifford-evidentialism
+  +> [Undecidable forced options exist] // instance support: (4) supplies momentousness and forcedness, (7) the undecidability of the choice between the two stakes by pure intellect; the religious question instantiates the existence condition

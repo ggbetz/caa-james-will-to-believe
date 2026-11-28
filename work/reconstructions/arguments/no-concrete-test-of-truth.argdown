@@ -1,0 +1,18 @@
+/*
+  Reconstruction of §VI (corpus l.71): no concrete test of truth has ever
+  been agreed upon, so the conviction of possessing objective certitude is
+  itself one more subjective opinion. Premise (1) is the map claim [No
+  agreed test of truth] verbatim (identity grounds the map's <+ edge); the
+  conclusion is the map claim [Certitude conviction is one more subjective
+  opinion] verbatim (identity grounds the map's +> edge). Unexpressed
+  premise (2) marked implicit. Least sure: (2), the bridge from the
+  verdict-relative, dispute-ridden character of the certitude claim to its
+  counting as one more subjective opinion.
+*/
+
+<No concrete test of truth> {implicit_premises: [2]}
+
+(1) [No agreed test of truth]: No concrete test of what is really true has ever been agreed upon, and the much lauded objective evidence is a mere aspiration or Grenzbegriff marking an infinitely remote ideal.
+(2) To claim that certain truths now possess objective evidence is simply to say that when you think them true and they are true, then their evidence is objective, otherwise it is not; and practically one's conviction that the evidence one goes by is of the real objective brand turns on one's own verdict — for what a contradictory array of opinions have objective evidence and absolute certitude been claimed! // bridging premise: the certitude claim is verdict-relative and disputed across the whole field
+-- {"from": [1, 2], "scheme": "subsumption: the objective-certitude claim, with no agreed test behind it and a merely verdict-relative warrant, is one opinion among the contested lot"} --
+(3) [Certitude conviction is one more subjective opinion]: Our practical conviction that our evidence is of the real objective brand is itself only one more subjective opinion added to the lot.

@@ -1,0 +1,25 @@
+/*
+  Reconstruction of §II (corpus l.35): the scientific ethos against
+  voluntary belief — James's statement of the opponent case, which on the
+  map attacks the central claim. Premises (1)-(3) are text-stated; the
+  conclusion is the map gist's summary. Declared relation: ->
+  [Right to believe] — the ethos norm (the incorruptibly truthful
+  intellect ought positively to prefer bitterness and unacceptableness to
+  the heart in its cup, and voluntary belief must not be tolerated) is
+  contrary to the right to adopt a believing attitude in religious matters
+  even when our logical intellect has not been coerced; annotated:
+  A-scientific-ethos attacks C-right-to-believe. No implicit premises.
+  Least sure: the declared attack — the ethos is here a sociological
+  description that carries a norm ('write as if... ought'); the clash is
+  with the right's permissiveness, which is what makes it the opponent
+  case on the map.
+*/
+
+<Scientific ethos against voluntary belief>
+
+(1) The magnificent edifice of the physical sciences was reared by thousands of disinterested moral lives lying buried in its mere foundations: what patience and postponement, what choking down of preference, what submission to the icy laws of outer fact are wrought into its very stones and mortar, and how absolutely impersonal it stands in its vast augustness.
+(2) Against this edifice every little sentimentalist who comes blowing his voluntary smoke-wreaths, and pretending to decide things from out of his private dream, seems besotted and contemptible.
+(3) Those bred in the rugged and manly school of science feel like spewing such subjectivism out of their mouths, and those who have caught the scientific fever pass over to the opposite extreme, writing as if the incorruptibly truthful intellect ought positively to prefer bitterness and unacceptableness to the heart in its cup.
+-- {"from": [1, 2, 3], "scheme": "inductive summary: the scientific virtues of disinterested submission issue in an anti-voluntarist ethos"} --
+(4) [Scientific loyalties forbid voluntary belief]: The whole system of loyalties which grow up in the schools of science goes dead against the toleration of voluntary belief, and those bred in the school of science write as if the incorruptibly truthful intellect ought positively to prefer bitterness and unacceptableness to the heart in its cup.
+  -> [Right to believe] // the ethos norm — voluntary belief must not be tolerated, the intellect ought to prefer the bitter and the unpalatable — is contrary to the right to adopt a believing attitude in religious matters even when our logical intellect has not been coerced; annotated: A-scientific-ethos attacks C-right-to-believe

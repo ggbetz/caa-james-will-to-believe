@@ -1,0 +1,31 @@
+/*
+  Reconstruction of §IX (corpus l.95): the moral case as a supporting line
+  for the thesis. Concludes that the option of having moral beliefs is
+  decided by the heart, not by pure intellect — an instance of the thesis's
+  antecedent and consequent; the declared +> is instance support (the moral
+  case is one option of the kind the thesis is about). Unexpressed premise
+  (5) marked implicit (the §I taxonomy is never invoked in §IX). Least
+  sure: (4)'s assimilation of "cannot wait for sensible proof" to
+  intellectual undecidability, and (6)'s will-decides claim, which James
+  asserts rather than argues ("How can your pure intellect decide?").
+  Mapper note: the map's open comment hypothesises +> [Undecidable forced
+  options exist] from this argument (l.95: the sceptic "with his whole
+  nature adopts the doubting attitude" — no neutral ground). The declared
+  conclusion does not by itself assert forcedness ("cannot wait with
+  impunity"), so the relation is NOT declared here; re-derive on the map
+  side if wanted.
+*/
+
+<Moral questions decided by heart> {implicit_premises: [5]}
+
+(1) A moral question is a question not of what sensibly exists, but of what is good, or would be good if it did exist.
+(2) Science can tell us what exists; but to compare the worths, both of what exists and of what does not exist, we must consult not science, but what Pascal calls our heart.
+-- {"from": [1, 2], "scheme": "subsumption: the object of a moral question (the good) lies outside what science determines, so deciding it requires consulting the heart"} --
+(3) A moral question is decided by our heart, not by science or our pure intellect.
+(4) The solution of a moral question cannot wait for sensible proof; and moral scepticism can no more be refuted or proved by logic than intellectual scepticism can.
+(5) A question whose solution cannot wait for sensible proof, and that logic can neither refute nor prove, is an option between propositions that cannot be decided on intellectual grounds. // bridging premise: moral questions fall under the class of intellectually undecidable options
+-- {"from": [4, 5], "scheme": "modus ponens with the taxonomy bridge"} --
+(6) The question whether there is a realm of moral reality is an option between propositions that cannot be decided on intellectual grounds.
+-- {"from": [3, 6], "scheme": "universal instantiation / application: the undecidable option is a moral question, and moral questions are decided by the heart"} --
+(7) [Moral reality decided by heart]: The question whether there is a realm of moral reality is decided by our heart, not by our pure intellect: it is an option between propositions that cannot be decided on intellectual grounds and cannot wait for sensible proof, and our passional nature — our whole nature — decides it.
+  +> [James's Thesis] // instance support: the moral case instantiates both the antecedent (a genuine, intellectually undecidable option) and the consequent (the passional nature decides it); annotated: A-moral-questions-heart-decides supports C-james-thesis
